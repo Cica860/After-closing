@@ -1,0 +1,5 @@
+.DS_Store
+
+# 原始素材和参考照片（可能涉及馆方版权，且体积大），先不进公开仓库
+assets_raw/
+reference_photos/
