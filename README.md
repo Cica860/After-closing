@@ -20,11 +20,15 @@ docs/
     01_燕都_伯矩鬲.md
   制作/
     美术制作脚本.md        参考图 → Tripo → Blender → Cocos 的制作流程与提示词
+    生图操作手册.md        给动手生图的人：逐步操作、提示词、文件命名
   讨论记录与决策.md         讨论过程、决策理由、被否决的方案（按日期追加）
   archive/                 已弃用的方案，仅作历史记录
+game/                     Cocos Creator 3.8.8 工程（微信小游戏 + H5）
+art_ref/                  选定的风格图、场景参考图、多视图（原始照片和 _inbox 不进仓库）
+blender/scripts/          Blender 建模脚本
 ```
 
-本地还有 `assets_raw/`（原始素材）和 `reference_photos/`（文物参考照片），可能涉及馆方版权且体积大，**不上传仓库**（见 `.gitignore`）。
+开发机上还有 `art_ref/_inbox/`（生图收件箱）、`art_ref/*/photos/`（文物原始照片）、`tripo/`、`export/`、`.blend` 文件：体积大或可能涉及馆方版权，**不上传仓库**（见 `.gitignore`）。
 
 ## 协作约定
 
