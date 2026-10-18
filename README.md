@@ -24,15 +24,18 @@ docs/
   讨论记录与决策.md         讨论过程、决策理由、被否决的方案（按日期追加）
   archive/                 已弃用的方案，仅作历史记录
 game/                     Cocos Creator 3.8.8 工程（微信小游戏 + H5）
-art_ref/                  选定的风格图、场景参考图、多视图（原始照片和 _inbox 不进仓库）
+art_ref/                  美术参考：_inbox/ 是生图交付收件箱，审图记录.md 是审图结果
+tripo/                    Tripo 生成的文物 GLB
 blender/scripts/          Blender 建模脚本
 ```
 
-开发机上还有 `art_ref/_inbox/`（生图收件箱）、`art_ref/*/photos/`（文物原始照片）、`tripo/`、`export/`、`.blend` 文件：体积大或可能涉及馆方版权，**不上传仓库**（见 `.gitignore`）。
+**仓库必须保持私有**：`art_ref/*/photos/` 里有文物真实照片，可能涉及馆方版权，只作建模参考。`export/` 和 `.blend` 是可重建的中间产物，不进仓库。
 
 ## 协作约定
 
 - 改之前先 `git pull`，改完再提交推送；**不要用网页上传覆盖文件**，容易冲掉对方的修改
+- **生图交付**：按 `docs/制作/生图操作手册.md`，图提交到 `art_ref/_inbox/第N步/`，审图结果看 `art_ref/审图记录.md`
+- **游戏工程**：`game/` 用 Cocos Creator 3.8.8 打开；`library/`、`temp/`、`build/` 是本地生成的，不进仓库
 - 文件名不带版本号，版本号写在文档标题里；历史版本看 git 记录
 - 新的决策追加到 `docs/讨论记录与决策.md` 末尾
 - 弃用的文档移到 `docs/archive/`，开头标注"已弃用"

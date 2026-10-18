@@ -1,13 +1,6 @@
 .DS_Store
 
-# 原始素材和参考照片（可能涉及馆方版权，且体积大），先不进公开仓库
-assets_raw/
-reference_photos/
-
-# 美术工作目录：中间产物体积大，文物照片可能涉及版权
-art_ref/_inbox/
-art_ref/**/photos/
-tripo/
+# 美术：生图和 Tripo 产物走 git 交付（仓库保持私有）；以下是可重建的中间产物
 export/
 blender/*.blend
 blender/*.blend1
