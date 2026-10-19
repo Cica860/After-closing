@@ -9,6 +9,8 @@
 - **AI**：腾讯混元（器灵对话与判定、识图、生图）
 - **3D 管线**：Tripo → Blender → Cocos
 
+> **接着做之前先读 [`docs/进度与待办.md`](docs/进度与待办.md)**：当前进度、待办清单、机器环境、管线命令、踩过的坑
+
 ## 目录
 
 ```
@@ -21,12 +23,16 @@ docs/
   制作/
     美术制作脚本.md        参考图 → Tripo → Blender → Cocos 的制作流程与提示词
     生图操作手册.md        给动手生图的人：逐步操作、提示词、文件命名
+  进度与待办.md            交接文档：进度、待办、环境、管线速查（新对话从这里开始）
   讨论记录与决策.md         讨论过程、决策理由、被否决的方案（按日期追加）
   archive/                 已弃用的方案，仅作历史记录
 game/                     Cocos Creator 3.8.8 工程（微信小游戏 + H5）
+  assets/models/           修整好的 GLB（文物、场景），直接给 Cocos 用
 art_ref/                  美术参考：_inbox/ 是生图交付收件箱，审图记录.md 是审图结果
-tripo/                    Tripo 生成的文物 GLB
-blender/scripts/          Blender 建模脚本
+  style/ SC1_大堂/ SC2_燕都/ SC3_修复室/ 伯矩鬲/ 堇鼎/ 角色/
+  tripo/                   Tripo 生成的原始 GLB + 审核渲染
+blender/scripts/          Blender 脚本：切多视图、审模型、修文物、搭场景
+tools/remote/             远程操控搭档 Mac 的脚本（豆包、Tripo）
 ```
 
 **仓库必须保持私有**：`art_ref/*/photos/` 里有文物真实照片，可能涉及馆方版权，只作建模参考。`export/` 和 `.blend` 是可重建的中间产物，不进仓库。
@@ -47,6 +53,8 @@ blender/scripts/          Blender 建模脚本
 - [x] 第 12 节待定问题全部拍板
 - [x] 序章、第一展厅伯矩鬲 逐屏脚本 v0.1（中期汇报演示内容）
 - [x] 美术制作脚本 v0.1（参照小王子教程）
-- [ ] 风格概念图 → 选定美术风格
-- [ ] 技术链路验证（伯矩鬲：Tripo → Blender → Cocos → 混元）
+- [x] 风格定稿（风格 B）、三个场景参考图与补视角、鬲灵 / 鼎灵角色表（2026-10-18）
+- [x] 伯矩鬲、堇鼎：照片 → 多视图 → Tripo → Blender 修整，GLB 进 `game/assets/models/`
+- [x] SC1 大堂 Blender 白模 v1
+- [ ] Cocos 序章垂直切片 + 混元接入（详见 `docs/进度与待办.md`）
 - [ ] 史实与文物信息核对（文档中标 ⚠️ 的条目）
