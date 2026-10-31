@@ -26,3 +26,20 @@
 ## 贴图（Poly Haven CC0）
 
 `blender/scripts/fetch_textures.py` 下载到 `blender/textures/`：granite_tile_03、clay_plaster、dark_wood、velour_velvet、metal_plate。
+
+## 音效（Kenney，CC0，已入库 `音效/`）
+
+impact-sounds、interface-sounds、rpg-audio 三个包，各自目录里有 License.txt。序章对应：
+
+| 声音 | 文件 |
+|---|---|
+| 敲青铜 | impactBell_heavy_*、impactMetal_* |
+| 敲树脂（仿品） | impactSoft_*、impactPlate_* |
+| 推门 / 锁门 | rpg-audio 的 doorOpen_* / doorClose_* |
+| 擦钱币 | scratch_* |
+| 名签飞入 / 贴签 / 按入 | select_*、drop_*、click_* |
+| 翻卡片 | bookFlip* |
+| 湮语失真 | glitch_* |
+| 脚步 | footstep_concrete_* |
+
+还缺：空展厅环境音、三段配乐（安静 / 不安 / 舒展）——Pixabay 音乐没有接口，另找或手动下载。
