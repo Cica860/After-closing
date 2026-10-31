@@ -217,6 +217,74 @@ def showcase(tag, x, y, art):
     art(x, y, 0.96)
 
 
+
+# 鉴定长桌：删掉白模里的方块道具，换成 Poly Haven 模型（CC0，blender/scripts/fetch_models.py 下载）
+MODELS = Path(__file__).resolve().parent.parent / "models"
+for o in list(scene.objects):
+    if o.name.split(".")[0].startswith(("号码牌_", "放大镜", "登记单_")):
+        bpy.data.objects.remove(o)
+TX, TY, TR, TOP = -1.3, -2.2, math.radians(-8), 0.78   # 长桌中心、朝向、桌面高（同 build_sc1.py）
+
+
+def table_xy(lx, ly):
+    """桌面局部坐标（x 沿桌长，y 朝远墙为正）→ 世界坐标"""
+    c, s_ = math.cos(TR), math.sin(TR)
+    return (TX + lx * c - ly * s_, TY + lx * s_ + ly * c)
+
+
+def prop(name, model, lx, ly, z=TOP, rot_z=0.0, rot_x=0.0, scale=1.0, tint=None, on_table=True):
+    before = set(bpy.data.objects)
+    bpy.ops.import_scene.gltf(filepath=str(next((MODELS / model).glob("*.gltf"))))
+    objs = [o for o in bpy.data.objects if o not in before and o.type == "MESH"]
+    bpy.ops.object.select_all(action="DESELECT")
+    for o in objs:
+        o.select_set(True)
+    bpy.context.view_layer.objects.active = objs[0]
+    bpy.ops.object.parent_clear(type="CLEAR_KEEP_TRANSFORM")
+    if len(objs) > 1:
+        bpy.ops.object.join()
+    o = bpy.context.object
+    o.name = f"道具_{name}"
+    o.rotation_mode = "XYZ"
+    o.rotation_euler = (math.radians(rot_x), 0, 0)
+    o.scale = (scale, scale, scale)
+    bpy.ops.object.transform_apply(location=True, rotation=True, scale=True)
+    zmin = min((o.matrix_world @ Vector(c)).z for c in o.bound_box)
+    x, y = table_xy(lx, ly) if on_table else (lx, ly)
+    o.location = (x, y, z - zmin)
+    o.rotation_euler = (0, 0, (TR if on_table else 0) + math.radians(rot_z))
+    if tint:
+        for m in o.data.materials:
+            b = next((n for n in m.node_tree.nodes if n.type == "BSDF_PRINCIPLED"), None)
+            if b and not b.inputs["Base Color"].is_linked:
+                b.inputs["Base Color"].default_value = (*tint, 1)
+            elif b:
+                hs = m.node_tree.nodes.new("ShaderNodeHueSaturation")
+                hs.inputs["Saturation"].default_value = 0.0
+                hs.inputs["Value"].default_value = 0.25
+                src = b.inputs["Base Color"].links[0].from_socket
+                m.node_tree.links.new(src, hs.inputs["Color"])
+                m.node_tree.links.new(hs.outputs["Color"], b.inputs["Base Color"])
+    return o
+
+
+# 送来鉴定的东西（桌面左段）；中间 lx≈0.25 是铜钱（Cocos 里加的），留空
+prop("青花瓶", "antique_ceramic_vase_01", -0.12, 0.28, rot_z=20)  # 主机位只拍到桌子右 2/3，好看的往里放
+prop("铜瓶", "brass_vase_01", -0.62, 0.3, scale=0.7)
+prop("木盘", "carved_wooden_plate", -0.35, 0.05, rot_z=15)
+prop("茶具", "tea_set_01", -0.6, -0.2, rot_z=-10, scale=0.4)
+# 专家的工具（铜钱旁边）
+prop("放大镜", "magnifying_glass_01", 0.5, 0.05, rot_x=90, rot_z=35)
+prop("眼镜", "round_spectacles", 0.08, 0.22, rot_x=0, rot_z=-25)
+prop("台灯", "desk_lamp_arm_01", 1.15, 0.38, rot_z=-140, scale=0.85, tint=(0.04, 0.04, 0.04))
+# 登记（桌面右段）
+prop("夹板", "clipboard", 0.95, -0.12, rot_z=12)
+prop("便签", "office_notepads", 0.6, -0.3, rot_z=-6, scale=0.32)
+prop("文具", "stationery_supplies", 0.8, 0.3, rot_z=-20, scale=0.9)
+# 桌后两张凳子
+prop("凳子_0", "chinese_stool", -0.6, 0.85, z=0, rot_z=180)
+prop("凳子_1", "chinese_stool", 0.55, 0.85, z=0, rot_z=176)
+
 # 主机位视野窄（水平约 ±29°），两座柜子要落在画面里、又不能挡玻璃门（门 x -4.4~-2.0, y 6）
 # 远墙左段：方彝（毫米单位、已竖直、盖已扣好）
 showcase("方彝", -0.9, 4.3, lambda x, y, z: scan("文物_方彝", ["fangyi_body.glb", "fangyi_lid.glb"], 0, 0.42, (x, y, z), 20, unit=0.001))
@@ -319,6 +387,16 @@ def surface_area(o):
     return s * abs(sc.x * sc.y * sc.z) ** (2 / 3)
 
 
+# 漫反射烘焙里金属没有颜色（金属的颜色全在高光里）：道具的金属度临时归零，铜瓶、放大镜才不会烘成黑的
+for o in scene.objects:
+    if o.type == "MESH" and o.name.startswith("道具_"):
+        for m in o.data.materials:
+            for n in m.node_tree.nodes:
+                if n.type == "BSDF_PRINCIPLED":
+                    for l in list(n.inputs["Metallic"].links):
+                        m.node_tree.links.remove(l)
+                    n.inputs["Metallic"].default_value = 0.0
+
 scene.render.bake.margin = 8
 scene.cycles.bake_type = "DIFFUSE"
 scene.render.bake.use_pass_direct = True
@@ -340,7 +418,8 @@ for i, o in enumerate(objs):
     bpy.ops.object.mode_set(mode="OBJECT")
     # 尺寸：按面积，2 的幂
     side = math.sqrt(max(surface_area(o), 0.01)) * args.texel
-    res = int(2 ** round(math.log2(min(max(side, 128), 2048))))
+    lo = 512 if o.name.startswith("道具_") else 128   # 道具小但要看清纹样
+    res = int(2 ** round(math.log2(min(max(side, lo), 2048))))
     img = bpy.data.images.new(f"bake_{o.name}", res, res, float_buffer=True)
     # 每个材质槽都放一个选中的 Image 节点指向同一张图
     for slot in o.material_slots:

@@ -58,29 +58,11 @@
       "id": "20309",
       "name": "baked_展柜方彝_顶.material",
       "userData": {
-        "gltfIndex": 49
+        "gltfIndex": 33
       },
       "ver": "1.0.14",
       "imported": true,
       "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "21030": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@21030",
-      "displayName": "",
-      "id": "21030",
-      "name": "立方体.044.mesh",
-      "userData": {
-        "gltfIndex": 40,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
         ".json"
       ],
       "subMetas": {}
@@ -92,7 +74,7 @@
       "id": "24834",
       "name": "baked_桌裙_右.material",
       "userData": {
-        "gltfIndex": 31
+        "gltfIndex": 21
       },
       "ver": "1.0.14",
       "imported": true,
@@ -139,64 +121,6 @@
       ],
       "subMetas": {}
     },
-    "29341": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@29341",
-      "displayName": "",
-      "id": "29341",
-      "name": "立方体.038.mesh",
-      "userData": {
-        "gltfIndex": 27,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "35301": {
-      "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@35301",
-      "displayName": "",
-      "id": "35301",
-      "name": "Image_1-49.image",
-      "userData": {
-        "gltfIndex": 49,
-        "fixAlphaTransparencyArtifacts": true,
-        "hasAlpha": false,
-        "type": "texture"
-      },
-      "ver": "1.0.3",
-      "imported": true,
-      "files": [
-        ".jpg",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "37232": {
-      "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@37232",
-      "displayName": "",
-      "id": "37232",
-      "name": "Image_1-52.image",
-      "userData": {
-        "gltfIndex": 52,
-        "fixAlphaTransparencyArtifacts": true,
-        "hasAlpha": false,
-        "type": "texture"
-      },
-      "ver": "1.0.3",
-      "imported": true,
-      "files": [
-        ".jpg",
-        ".json"
-      ],
-      "subMetas": {}
-    },
     "43538": {
       "importer": "gltf-mesh",
       "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@43538",
@@ -204,13 +128,33 @@
       "id": "43538",
       "name": "立方体.029.mesh",
       "userData": {
-        "gltfIndex": 79,
+        "gltfIndex": 63,
         "triangleCount": 12
       },
       "ver": "1.1.1",
       "imported": true,
       "files": [
         ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "49969": {
+      "importer": "gltf-embeded-image",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@49969",
+      "displayName": "",
+      "id": "49969",
+      "name": "38-54.image",
+      "userData": {
+        "gltfIndex": 54,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".jpg",
         ".json"
       ],
       "subMetas": {}
@@ -252,7 +196,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2c13f"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@725c3"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -268,7 +212,7 @@
       "id": "53778",
       "name": "立方体.030.mesh",
       "userData": {
-        "gltfIndex": 77,
+        "gltfIndex": 61,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -302,26 +246,6 @@
       ],
       "subMetas": {}
     },
-    "55814": {
-      "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@55814",
-      "displayName": "",
-      "id": "55814",
-      "name": "37-36.image",
-      "userData": {
-        "gltfIndex": 36,
-        "fixAlphaTransparencyArtifacts": true,
-        "hasAlpha": false,
-        "type": "texture"
-      },
-      "ver": "1.0.3",
-      "imported": true,
-      "files": [
-        ".jpg",
-        ".json"
-      ],
-      "subMetas": {}
-    },
     "56167": {
       "importer": "gltf-mesh",
       "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@56167",
@@ -340,40 +264,18 @@
       ],
       "subMetas": {}
     },
-    "57030": {
-      "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@57030",
+    "56233": {
+      "importer": "gltf-material",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@56233",
       "displayName": "",
-      "id": "57030",
-      "name": "22-22.image",
+      "id": "56233",
+      "name": "baked_道具_茶具.material",
       "userData": {
-        "gltfIndex": 22,
-        "fixAlphaTransparencyArtifacts": true,
-        "hasAlpha": false,
-        "type": "texture"
+        "gltfIndex": 54
       },
-      "ver": "1.0.3",
+      "ver": "1.0.14",
       "imported": true,
       "files": [
-        ".jpg",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "58041": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@58041",
-      "displayName": "",
-      "id": "58041",
-      "name": "环体.mesh",
-      "userData": {
-        "gltfIndex": 31,
-        "triangleCount": 1152
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
         ".json"
       ],
       "subMetas": {}
@@ -392,11 +294,49 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2c661"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@aa7fc"
       },
       "ver": "1.0.22",
       "imported": true,
       "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "65085": {
+      "importer": "gltf-embeded-image",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@65085",
+      "displayName": "",
+      "id": "65085",
+      "name": "Image_1-37.image",
+      "userData": {
+        "gltfIndex": 37,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".jpg",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "65559": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@65559",
+      "displayName": "",
+      "id": "65559",
+      "name": "Cube.021.mesh",
+      "userData": {
+        "gltfIndex": 60,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
         ".json"
       ],
       "subMetas": {}
@@ -408,7 +348,7 @@
       "id": "67878",
       "name": "baked_展柜方彝_台.material",
       "userData": {
-        "gltfIndex": 47
+        "gltfIndex": 31
       },
       "ver": "1.0.14",
       "imported": true,
@@ -424,7 +364,7 @@
       "id": "69477",
       "name": "baked_说明牌_立杆.material",
       "userData": {
-        "gltfIndex": 59
+        "gltfIndex": 43
       },
       "ver": "1.0.14",
       "imported": true,
@@ -447,7 +387,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1a8e6"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@3ae70"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -463,7 +403,7 @@
       "id": "73684",
       "name": "Cube.012.mesh",
       "userData": {
-        "gltfIndex": 70,
+        "gltfIndex": 43,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -481,33 +421,13 @@
       "id": "77545",
       "name": "立方体.026.mesh",
       "userData": {
-        "gltfIndex": 54,
+        "gltfIndex": 38,
         "triangleCount": 12
       },
       "ver": "1.1.1",
       "imported": true,
       "files": [
         ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "78029": {
-      "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@78029",
-      "displayName": "",
-      "id": "78029",
-      "name": "25-25.image",
-      "userData": {
-        "gltfIndex": 25,
-        "fixAlphaTransparencyArtifacts": true,
-        "hasAlpha": false,
-        "type": "texture"
-      },
-      "ver": "1.0.3",
-      "imported": true,
-      "files": [
-        ".jpg",
         ".json"
       ],
       "subMetas": {}
@@ -537,7 +457,7 @@
       "id": "82188",
       "name": "立方体.032.mesh",
       "userData": {
-        "gltfIndex": 34,
+        "gltfIndex": 24,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -555,7 +475,7 @@
       "id": "84409",
       "name": "baked_柜座.material",
       "userData": {
-        "gltfIndex": 45
+        "gltfIndex": 29
       },
       "ver": "1.0.14",
       "imported": true,
@@ -571,7 +491,7 @@
       "id": "85772",
       "name": "baked_展台.material",
       "userData": {
-        "gltfIndex": 44
+        "gltfIndex": 28
       },
       "ver": "1.0.14",
       "imported": true,
@@ -594,7 +514,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@3632d"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b8f01"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -1004,150 +924,6 @@
       ],
       "subMetas": {}
     },
-    "bf7c4": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bf7c4",
-      "displayName": "",
-      "id": "bf7c4",
-      "name": "立方体.035.mesh",
-      "userData": {
-        "gltfIndex": 24,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "af686": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@af686",
-      "displayName": "",
-      "id": "af686",
-      "name": "立方体.036.mesh",
-      "userData": {
-        "gltfIndex": 25,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "8fc98": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@8fc98",
-      "displayName": "",
-      "id": "8fc98",
-      "name": "立方体.037.mesh",
-      "userData": {
-        "gltfIndex": 26,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "1e912": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1e912",
-      "displayName": "",
-      "id": "1e912",
-      "name": "立方体.039.mesh",
-      "userData": {
-        "gltfIndex": 28,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "03130": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@03130",
-      "displayName": "",
-      "id": "03130",
-      "name": "立方体.040.mesh",
-      "userData": {
-        "gltfIndex": 29,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "cc8cf": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@cc8cf",
-      "displayName": "",
-      "id": "cc8cf",
-      "name": "立方体.041.mesh",
-      "userData": {
-        "gltfIndex": 30,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "1f532": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1f532",
-      "displayName": "",
-      "id": "1f532",
-      "name": "柱体.001.mesh",
-      "userData": {
-        "gltfIndex": 32,
-        "triangleCount": 92
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "49b7c": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@49b7c",
-      "displayName": "",
-      "id": "49b7c",
-      "name": "柱体.mesh",
-      "userData": {
-        "gltfIndex": 33,
-        "triangleCount": 92
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
     "93b88": {
       "importer": "gltf-mesh",
       "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@93b88",
@@ -1155,7 +931,7 @@
       "id": "93b88",
       "name": "立方体.034.mesh",
       "userData": {
-        "gltfIndex": 35,
+        "gltfIndex": 25,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1173,7 +949,7 @@
       "id": "4e6e9",
       "name": "立方体.033.mesh",
       "userData": {
-        "gltfIndex": 36,
+        "gltfIndex": 26,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1191,97 +967,7 @@
       "id": "2bbda",
       "name": "立方体.031.mesh",
       "userData": {
-        "gltfIndex": 37,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "cb222": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@cb222",
-      "displayName": "",
-      "id": "cb222",
-      "name": "立方体.042.mesh",
-      "userData": {
-        "gltfIndex": 38,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "f50ae": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f50ae",
-      "displayName": "",
-      "id": "f50ae",
-      "name": "立方体.043.mesh",
-      "userData": {
-        "gltfIndex": 39,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "d8cb2": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d8cb2",
-      "displayName": "",
-      "id": "d8cb2",
-      "name": "立方体.045.mesh",
-      "userData": {
-        "gltfIndex": 41,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "8200c": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@8200c",
-      "displayName": "",
-      "id": "8200c",
-      "name": "立方体.046.mesh",
-      "userData": {
-        "gltfIndex": 42,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "58e8e": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@58e8e",
-      "displayName": "",
-      "id": "58e8e",
-      "name": "立方体.047.mesh",
-      "userData": {
-        "gltfIndex": 43,
+        "gltfIndex": 27,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1299,7 +985,7 @@
       "id": "043d1",
       "name": "立方体.048.mesh",
       "userData": {
-        "gltfIndex": 44,
+        "gltfIndex": 28,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1317,7 +1003,7 @@
       "id": "724e9",
       "name": "立方体.050.mesh",
       "userData": {
-        "gltfIndex": 45,
+        "gltfIndex": 29,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1335,7 +1021,7 @@
       "id": "fec62",
       "name": "立方体.049.mesh",
       "userData": {
-        "gltfIndex": 46,
+        "gltfIndex": 30,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1353,7 +1039,7 @@
       "id": "390f3",
       "name": "jinding.mesh",
       "userData": {
-        "gltfIndex": 47,
+        "gltfIndex": 31,
         "triangleCount": 20000
       },
       "ver": "1.1.1",
@@ -1371,7 +1057,7 @@
       "id": "69e32",
       "name": "立方体.021.mesh",
       "userData": {
-        "gltfIndex": 48,
+        "gltfIndex": 32,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1389,7 +1075,7 @@
       "id": "f65b1",
       "name": "立方体.020.mesh",
       "userData": {
-        "gltfIndex": 49,
+        "gltfIndex": 33,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1407,7 +1093,7 @@
       "id": "8ee8e",
       "name": "立方体.022.mesh",
       "userData": {
-        "gltfIndex": 50,
+        "gltfIndex": 34,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1425,7 +1111,7 @@
       "id": "5702e",
       "name": "立方体.023.mesh",
       "userData": {
-        "gltfIndex": 51,
+        "gltfIndex": 35,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1443,7 +1129,7 @@
       "id": "f342e",
       "name": "立方体.024.mesh",
       "userData": {
-        "gltfIndex": 52,
+        "gltfIndex": 36,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1461,7 +1147,7 @@
       "id": "6bd83",
       "name": "立方体.025.mesh",
       "userData": {
-        "gltfIndex": 53,
+        "gltfIndex": 37,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1479,169 +1165,7 @@
       "id": "3927b",
       "name": "立方体.027.mesh",
       "userData": {
-        "gltfIndex": 55,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "41ac8": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@41ac8",
-      "displayName": "",
-      "id": "41ac8",
-      "name": "Cube.001.mesh",
-      "userData": {
-        "gltfIndex": 56,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "2f6d1": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2f6d1",
-      "displayName": "",
-      "id": "2f6d1",
-      "name": "Cube.mesh",
-      "userData": {
-        "gltfIndex": 57,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "53dde": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@53dde",
-      "displayName": "",
-      "id": "53dde",
-      "name": "Cube.006.mesh",
-      "userData": {
-        "gltfIndex": 58,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "c2d4f": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c2d4f",
-      "displayName": "",
-      "id": "c2d4f",
-      "name": "Cube.009.mesh",
-      "userData": {
-        "gltfIndex": 59,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "2e7eb": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2e7eb",
-      "displayName": "",
-      "id": "2e7eb",
-      "name": "Cube.008.mesh",
-      "userData": {
-        "gltfIndex": 60,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "e97c4": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@e97c4",
-      "displayName": "",
-      "id": "e97c4",
-      "name": "Cube.014.mesh",
-      "userData": {
-        "gltfIndex": 61,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "ef8a8": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@ef8a8",
-      "displayName": "",
-      "id": "ef8a8",
-      "name": "Mesh_0.mesh",
-      "userData": {
-        "gltfIndex": 62,
-        "triangleCount": 19998
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "febc4": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@febc4",
-      "displayName": "",
-      "id": "febc4",
-      "name": "Mesh_0.002.mesh",
-      "userData": {
-        "gltfIndex": 63,
-        "triangleCount": 19950
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "c6e33": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c6e33",
-      "displayName": "",
-      "id": "c6e33",
-      "name": "Cube.002.mesh",
-      "userData": {
-        "gltfIndex": 64,
+        "gltfIndex": 39,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1659,7 +1183,7 @@
       "id": "97b51",
       "name": "Cube.003.mesh",
       "userData": {
-        "gltfIndex": 65,
+        "gltfIndex": 40,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1670,14 +1194,14 @@
       ],
       "subMetas": {}
     },
-    "fd4a2": {
+    "2f6d1": {
       "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@fd4a2",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2f6d1",
       "displayName": "",
-      "id": "fd4a2",
-      "name": "Cube.004.mesh",
+      "id": "2f6d1",
+      "name": "Cube.mesh",
       "userData": {
-        "gltfIndex": 66,
+        "gltfIndex": 41,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1688,32 +1212,14 @@
       ],
       "subMetas": {}
     },
-    "45f73": {
+    "c2d4f": {
       "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@45f73",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c2d4f",
       "displayName": "",
-      "id": "45f73",
-      "name": "Cube.005.mesh",
+      "id": "c2d4f",
+      "name": "Cube.009.mesh",
       "userData": {
-        "gltfIndex": 67,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "88b23": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@88b23",
-      "displayName": "",
-      "id": "88b23",
-      "name": "Cube.010.mesh",
-      "userData": {
-        "gltfIndex": 68,
+        "gltfIndex": 42,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1731,79 +1237,7 @@
       "id": "cf1a7",
       "name": "Cube.011.mesh",
       "userData": {
-        "gltfIndex": 69,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "c172e": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c172e",
-      "displayName": "",
-      "id": "c172e",
-      "name": "Cube.013.mesh",
-      "userData": {
-        "gltfIndex": 71,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "0a48a": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@0a48a",
-      "displayName": "",
-      "id": "0a48a",
-      "name": "Cube.007.mesh",
-      "userData": {
-        "gltfIndex": 72,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "1ed8d": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1ed8d",
-      "displayName": "",
-      "id": "1ed8d",
-      "name": "Cube.015.mesh",
-      "userData": {
-        "gltfIndex": 73,
-        "triangleCount": 12
-      },
-      "ver": "1.1.1",
-      "imported": true,
-      "files": [
-        ".bin",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "f051b": {
-      "importer": "gltf-mesh",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f051b",
-      "displayName": "",
-      "id": "f051b",
-      "name": "Cube.016.mesh",
-      "userData": {
-        "gltfIndex": 74,
+        "gltfIndex": 44,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1821,7 +1255,205 @@
       "id": "0842b",
       "name": "Cube.017.mesh",
       "userData": {
-        "gltfIndex": 75,
+        "gltfIndex": 45,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ef8a8": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@ef8a8",
+      "displayName": "",
+      "id": "ef8a8",
+      "name": "Mesh_0.mesh",
+      "userData": {
+        "gltfIndex": 46,
+        "triangleCount": 19998
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "febc4": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@febc4",
+      "displayName": "",
+      "id": "febc4",
+      "name": "Mesh_0.002.mesh",
+      "userData": {
+        "gltfIndex": 47,
+        "triangleCount": 19950
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "45f73": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@45f73",
+      "displayName": "",
+      "id": "45f73",
+      "name": "Cube.005.mesh",
+      "userData": {
+        "gltfIndex": 48,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "53dde": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@53dde",
+      "displayName": "",
+      "id": "53dde",
+      "name": "Cube.006.mesh",
+      "userData": {
+        "gltfIndex": 49,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0a48a": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@0a48a",
+      "displayName": "",
+      "id": "0a48a",
+      "name": "Cube.007.mesh",
+      "userData": {
+        "gltfIndex": 50,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2e7eb": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2e7eb",
+      "displayName": "",
+      "id": "2e7eb",
+      "name": "Cube.008.mesh",
+      "userData": {
+        "gltfIndex": 51,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c172e": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c172e",
+      "displayName": "",
+      "id": "c172e",
+      "name": "Cube.013.mesh",
+      "userData": {
+        "gltfIndex": 52,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e97c4": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@e97c4",
+      "displayName": "",
+      "id": "e97c4",
+      "name": "Cube.014.mesh",
+      "userData": {
+        "gltfIndex": 53,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1ed8d": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1ed8d",
+      "displayName": "",
+      "id": "1ed8d",
+      "name": "Cube.015.mesh",
+      "userData": {
+        "gltfIndex": 54,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f051b": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f051b",
+      "displayName": "",
+      "id": "f051b",
+      "name": "Cube.016.mesh",
+      "userData": {
+        "gltfIndex": 55,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "88b23": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@88b23",
+      "displayName": "",
+      "id": "88b23",
+      "name": "Cube.010.mesh",
+      "userData": {
+        "gltfIndex": 56,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1839,7 +1471,43 @@
       "id": "09513",
       "name": "Cube.018.mesh",
       "userData": {
-        "gltfIndex": 76,
+        "gltfIndex": 57,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "17dd0": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@17dd0",
+      "displayName": "",
+      "id": "17dd0",
+      "name": "Cube.019.mesh",
+      "userData": {
+        "gltfIndex": 58,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "181b3": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@181b3",
+      "displayName": "",
+      "id": "181b3",
+      "name": "Cube.020.mesh",
+      "userData": {
+        "gltfIndex": 59,
         "triangleCount": 12
       },
       "ver": "1.1.1",
@@ -1857,8 +1525,224 @@
       "id": "a0973",
       "name": "立方体.028.mesh",
       "userData": {
-        "gltfIndex": 78,
+        "gltfIndex": 62,
         "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "53b65": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@53b65",
+      "displayName": "",
+      "id": "53b65",
+      "name": "Plane.119.mesh",
+      "userData": {
+        "gltfIndex": 64,
+        "triangleCount": 666
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "344db": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@344db",
+      "displayName": "",
+      "id": "344db",
+      "name": "Plane.003.mesh",
+      "userData": {
+        "gltfIndex": 65,
+        "triangleCount": 1090
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a5f8b": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a5f8b",
+      "displayName": "",
+      "id": "a5f8b",
+      "name": "Plane.001.mesh",
+      "userData": {
+        "gltfIndex": 66,
+        "triangleCount": 1090
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a8010": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a8010",
+      "displayName": "",
+      "id": "a8010",
+      "name": "Box.001.mesh",
+      "userData": {
+        "gltfIndex": 67,
+        "triangleCount": 24102
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "93f42": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@93f42",
+      "displayName": "",
+      "id": "93f42",
+      "name": "clipboard_a.mesh",
+      "userData": {
+        "gltfIndex": 68,
+        "triangleCount": 6176
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "597d3": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@597d3",
+      "displayName": "",
+      "id": "597d3",
+      "name": "Sphere.002.mesh",
+      "userData": {
+        "gltfIndex": 69,
+        "triangleCount": 7240
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fd4a2": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@fd4a2",
+      "displayName": "",
+      "id": "fd4a2",
+      "name": "Cube.004.mesh",
+      "userData": {
+        "gltfIndex": 70,
+        "triangleCount": 4412
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aeaac": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@aeaac",
+      "displayName": "",
+      "id": "aeaac",
+      "name": "Circle.002.mesh",
+      "userData": {
+        "gltfIndex": 71,
+        "triangleCount": 2112
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e0f76": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@e0f76",
+      "displayName": "",
+      "id": "e0f76",
+      "name": "Circle.008.mesh",
+      "userData": {
+        "gltfIndex": 72,
+        "triangleCount": 11810
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dfbab": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@dfbab",
+      "displayName": "",
+      "id": "dfbab",
+      "name": "Circle.012.mesh",
+      "userData": {
+        "gltfIndex": 73,
+        "triangleCount": 40296
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2e991": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2e991",
+      "displayName": "",
+      "id": "2e991",
+      "name": "Circle.001.mesh",
+      "userData": {
+        "gltfIndex": 74,
+        "triangleCount": 21440
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "10a81": {
+      "importer": "gltf-mesh",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@10a81",
+      "displayName": "",
+      "id": "10a81",
+      "name": "Cylinder.006.mesh",
+      "userData": {
+        "gltfIndex": 75,
+        "triangleCount": 9408
       },
       "ver": "1.1.1",
       "imported": true,
@@ -2268,12 +2152,12 @@
       ],
       "subMetas": {}
     },
-    "f54c0": {
+    "c22c1": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f54c0",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c22c1",
       "displayName": "",
-      "id": "f54c0",
-      "name": "21-21.image",
+      "id": "c22c1",
+      "name": "22-21.image",
       "userData": {
         "gltfIndex": 21,
         "fixAlphaTransparencyArtifacts": true,
@@ -2288,12 +2172,32 @@
       ],
       "subMetas": {}
     },
-    "483da": {
+    "f6d6e": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@483da",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f6d6e",
       "displayName": "",
-      "id": "483da",
-      "name": "23-23.image",
+      "id": "f6d6e",
+      "name": "21-22.image",
+      "userData": {
+        "gltfIndex": 22,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".jpg",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b224c": {
+      "importer": "gltf-embeded-image",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b224c",
+      "displayName": "",
+      "id": "b224c",
+      "name": "tripo_image_16d80b58-1995-4dc1-8a83-9aa8929e1130_0_0-23.image",
       "userData": {
         "gltfIndex": 23,
         "fixAlphaTransparencyArtifacts": true,
@@ -2308,12 +2212,12 @@
       ],
       "subMetas": {}
     },
-    "b963f": {
+    "8f0ab": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b963f",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@8f0ab",
       "displayName": "",
-      "id": "b963f",
-      "name": "24-24.image",
+      "id": "8f0ab",
+      "name": "23-24.image",
       "userData": {
         "gltfIndex": 24,
         "fixAlphaTransparencyArtifacts": true,
@@ -2328,12 +2232,32 @@
       ],
       "subMetas": {}
     },
-    "bbe09": {
+    "6fc9e": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bbe09",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@6fc9e",
       "displayName": "",
-      "id": "bbe09",
-      "name": "26-26.image",
+      "id": "6fc9e",
+      "name": "24-25.image",
+      "userData": {
+        "gltfIndex": 25,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".jpg",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cb3a5": {
+      "importer": "gltf-embeded-image",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@cb3a5",
+      "displayName": "",
+      "id": "cb3a5",
+      "name": "25-26.image",
       "userData": {
         "gltfIndex": 26,
         "fixAlphaTransparencyArtifacts": true,
@@ -2348,12 +2272,12 @@
       ],
       "subMetas": {}
     },
-    "9feba": {
+    "b3b5b": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@9feba",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b3b5b",
       "displayName": "",
-      "id": "9feba",
-      "name": "27-27.image",
+      "id": "b3b5b",
+      "name": "42-27.image",
       "userData": {
         "gltfIndex": 27,
         "fixAlphaTransparencyArtifacts": true,
@@ -2368,12 +2292,12 @@
       ],
       "subMetas": {}
     },
-    "2c13f": {
+    "725c3": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2c13f",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@725c3",
       "displayName": "",
-      "id": "2c13f",
-      "name": "28-28.image",
+      "id": "725c3",
+      "name": "41-28.image",
       "userData": {
         "gltfIndex": 28,
         "fixAlphaTransparencyArtifacts": true,
@@ -2388,12 +2312,12 @@
       ],
       "subMetas": {}
     },
-    "1a8e6": {
+    "3ae70": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1a8e6",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@3ae70",
       "displayName": "",
-      "id": "1a8e6",
-      "name": "29-29.image",
+      "id": "3ae70",
+      "name": "43-29.image",
       "userData": {
         "gltfIndex": 29,
         "fixAlphaTransparencyArtifacts": true,
@@ -2408,12 +2332,12 @@
       ],
       "subMetas": {}
     },
-    "07c04": {
+    "d4dd9": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@07c04",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d4dd9",
       "displayName": "",
-      "id": "07c04",
-      "name": "30-30.image",
+      "id": "d4dd9",
+      "name": "45-30.image",
       "userData": {
         "gltfIndex": 30,
         "fixAlphaTransparencyArtifacts": true,
@@ -2428,12 +2352,12 @@
       ],
       "subMetas": {}
     },
-    "4af32": {
+    "1c55b": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@4af32",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1c55b",
       "displayName": "",
-      "id": "4af32",
-      "name": "31-31.image",
+      "id": "1c55b",
+      "name": "44-31.image",
       "userData": {
         "gltfIndex": 31,
         "fixAlphaTransparencyArtifacts": true,
@@ -2448,12 +2372,12 @@
       ],
       "subMetas": {}
     },
-    "d873f": {
+    "6d527": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d873f",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@6d527",
       "displayName": "",
-      "id": "d873f",
-      "name": "32-32.image",
+      "id": "6d527",
+      "name": "46-32.image",
       "userData": {
         "gltfIndex": 32,
         "fixAlphaTransparencyArtifacts": true,
@@ -2468,12 +2392,12 @@
       ],
       "subMetas": {}
     },
-    "f96c9": {
+    "84b66": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f96c9",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@84b66",
       "displayName": "",
-      "id": "f96c9",
-      "name": "33-33.image",
+      "id": "84b66",
+      "name": "Image_2-33.image",
       "userData": {
         "gltfIndex": 33,
         "fixAlphaTransparencyArtifacts": true,
@@ -2488,12 +2412,12 @@
       ],
       "subMetas": {}
     },
-    "b8848": {
+    "8581d": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b8848",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@8581d",
       "displayName": "",
-      "id": "b8848",
-      "name": "34-34.image",
+      "id": "8581d",
+      "name": "Image_1-34.image",
       "userData": {
         "gltfIndex": 34,
         "fixAlphaTransparencyArtifacts": true,
@@ -2508,12 +2432,12 @@
       ],
       "subMetas": {}
     },
-    "be5f9": {
+    "52af7": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@be5f9",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@52af7",
       "displayName": "",
-      "id": "be5f9",
-      "name": "35-35.image",
+      "id": "52af7",
+      "name": "Image_0-35.image",
       "userData": {
         "gltfIndex": 35,
         "fixAlphaTransparencyArtifacts": true,
@@ -2528,14 +2452,14 @@
       ],
       "subMetas": {}
     },
-    "d6b92": {
+    "464ab": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d6b92",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@464ab",
       "displayName": "",
-      "id": "d6b92",
-      "name": "36-37.image",
+      "id": "464ab",
+      "name": "Image_2-36.image",
       "userData": {
-        "gltfIndex": 37,
+        "gltfIndex": 36,
         "fixAlphaTransparencyArtifacts": true,
         "hasAlpha": false,
         "type": "texture"
@@ -2548,12 +2472,12 @@
       ],
       "subMetas": {}
     },
-    "29e01": {
+    "118e1": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@29e01",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@118e1",
       "displayName": "",
-      "id": "29e01",
-      "name": "tripo_image_16d80b58-1995-4dc1-8a83-9aa8929e1130_0_0-38.image",
+      "id": "118e1",
+      "name": "Image_0-38.image",
       "userData": {
         "gltfIndex": 38,
         "fixAlphaTransparencyArtifacts": true,
@@ -2568,12 +2492,12 @@
       ],
       "subMetas": {}
     },
-    "e3136": {
+    "5569e": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@e3136",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@5569e",
       "displayName": "",
-      "id": "e3136",
-      "name": "38-39.image",
+      "id": "5569e",
+      "name": "Image_2-39.image",
       "userData": {
         "gltfIndex": 39,
         "fixAlphaTransparencyArtifacts": true,
@@ -2588,12 +2512,12 @@
       ],
       "subMetas": {}
     },
-    "3632d": {
+    "b8f01": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@3632d",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b8f01",
       "displayName": "",
-      "id": "3632d",
-      "name": "39-40.image",
+      "id": "b8f01",
+      "name": "Image_1-40.image",
       "userData": {
         "gltfIndex": 40,
         "fixAlphaTransparencyArtifacts": true,
@@ -2608,12 +2532,12 @@
       ],
       "subMetas": {}
     },
-    "d916a": {
+    "dcf7f": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d916a",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@dcf7f",
       "displayName": "",
-      "id": "d916a",
-      "name": "40-41.image",
+      "id": "dcf7f",
+      "name": "Image_0-41.image",
       "userData": {
         "gltfIndex": 41,
         "fixAlphaTransparencyArtifacts": true,
@@ -2628,12 +2552,12 @@
       ],
       "subMetas": {}
     },
-    "7e2c0": {
+    "9c697": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@7e2c0",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@9c697",
       "displayName": "",
-      "id": "7e2c0",
-      "name": "45-42.image",
+      "id": "9c697",
+      "name": "Image_2-42.image",
       "userData": {
         "gltfIndex": 42,
         "fixAlphaTransparencyArtifacts": true,
@@ -2648,12 +2572,12 @@
       ],
       "subMetas": {}
     },
-    "b5dbc": {
+    "b2ef7": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b5dbc",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b2ef7",
       "displayName": "",
-      "id": "b5dbc",
-      "name": "44-43.image",
+      "id": "b2ef7",
+      "name": "Image_1-43.image",
       "userData": {
         "gltfIndex": 43,
         "fixAlphaTransparencyArtifacts": true,
@@ -2668,12 +2592,12 @@
       ],
       "subMetas": {}
     },
-    "03aa6": {
+    "2b641": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@03aa6",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2b641",
       "displayName": "",
-      "id": "03aa6",
-      "name": "46-44.image",
+      "id": "2b641",
+      "name": "Image_0-44.image",
       "userData": {
         "gltfIndex": 44,
         "fixAlphaTransparencyArtifacts": true,
@@ -2688,12 +2612,12 @@
       ],
       "subMetas": {}
     },
-    "90df5": {
+    "bc6c9": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@90df5",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bc6c9",
       "displayName": "",
-      "id": "90df5",
-      "name": "48-45.image",
+      "id": "bc6c9",
+      "name": "26-45.image",
       "userData": {
         "gltfIndex": 45,
         "fixAlphaTransparencyArtifacts": true,
@@ -2708,12 +2632,12 @@
       ],
       "subMetas": {}
     },
-    "b188e": {
+    "09cac": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b188e",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@09cac",
       "displayName": "",
-      "id": "b188e",
-      "name": "47-46.image",
+      "id": "09cac",
+      "name": "27-46.image",
       "userData": {
         "gltfIndex": 46,
         "fixAlphaTransparencyArtifacts": true,
@@ -2728,12 +2652,12 @@
       ],
       "subMetas": {}
     },
-    "e3d10": {
+    "c6628": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@e3d10",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c6628",
       "displayName": "",
-      "id": "e3d10",
-      "name": "49-47.image",
+      "id": "c6628",
+      "name": "28-47.image",
       "userData": {
         "gltfIndex": 47,
         "fixAlphaTransparencyArtifacts": true,
@@ -2748,12 +2672,12 @@
       ],
       "subMetas": {}
     },
-    "f1da8": {
+    "bbb86": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f1da8",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bbb86",
       "displayName": "",
-      "id": "f1da8",
-      "name": "Image_2-48.image",
+      "id": "bbb86",
+      "name": "37-48.image",
       "userData": {
         "gltfIndex": 48,
         "fixAlphaTransparencyArtifacts": true,
@@ -2768,12 +2692,32 @@
       ],
       "subMetas": {}
     },
-    "7be40": {
+    "afba8": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@7be40",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@afba8",
       "displayName": "",
-      "id": "7be40",
-      "name": "Image_0-50.image",
+      "id": "afba8",
+      "name": "39-49.image",
+      "userData": {
+        "gltfIndex": 49,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".jpg",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "acf32": {
+      "importer": "gltf-embeded-image",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@acf32",
+      "displayName": "",
+      "id": "acf32",
+      "name": "40-50.image",
       "userData": {
         "gltfIndex": 50,
         "fixAlphaTransparencyArtifacts": true,
@@ -2788,12 +2732,12 @@
       ],
       "subMetas": {}
     },
-    "73e37": {
+    "0303e": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@73e37",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@0303e",
       "displayName": "",
-      "id": "73e37",
-      "name": "Image_2-51.image",
+      "id": "0303e",
+      "name": "35-51.image",
       "userData": {
         "gltfIndex": 51,
         "fixAlphaTransparencyArtifacts": true,
@@ -2808,12 +2752,32 @@
       ],
       "subMetas": {}
     },
-    "72f85": {
+    "2125b": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@72f85",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2125b",
       "displayName": "",
-      "id": "72f85",
-      "name": "Image_0-53.image",
+      "id": "2125b",
+      "name": "36-52.image",
+      "userData": {
+        "gltfIndex": 52,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".jpg",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfe01": {
+      "importer": "gltf-embeded-image",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bfe01",
+      "displayName": "",
+      "id": "bfe01",
+      "name": "33-53.image",
       "userData": {
         "gltfIndex": 53,
         "fixAlphaTransparencyArtifacts": true,
@@ -2828,32 +2792,12 @@
       ],
       "subMetas": {}
     },
-    "a5e03": {
+    "f788e": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a5e03",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f788e",
       "displayName": "",
-      "id": "a5e03",
-      "name": "Image_2-54.image",
-      "userData": {
-        "gltfIndex": 54,
-        "fixAlphaTransparencyArtifacts": true,
-        "hasAlpha": false,
-        "type": "texture"
-      },
-      "ver": "1.0.3",
-      "imported": true,
-      "files": [
-        ".jpg",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "20ee5": {
-      "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@20ee5",
-      "displayName": "",
-      "id": "20ee5",
-      "name": "Image_1-55.image",
+      "id": "f788e",
+      "name": "31-55.image",
       "userData": {
         "gltfIndex": 55,
         "fixAlphaTransparencyArtifacts": true,
@@ -2868,12 +2812,12 @@
       ],
       "subMetas": {}
     },
-    "0276f": {
+    "462c2": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@0276f",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@462c2",
       "displayName": "",
-      "id": "0276f",
-      "name": "Image_0-56.image",
+      "id": "462c2",
+      "name": "34-56.image",
       "userData": {
         "gltfIndex": 56,
         "fixAlphaTransparencyArtifacts": true,
@@ -2888,12 +2832,12 @@
       ],
       "subMetas": {}
     },
-    "eb61a": {
+    "1c255": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@eb61a",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1c255",
       "displayName": "",
-      "id": "eb61a",
-      "name": "Image_2-57.image",
+      "id": "1c255",
+      "name": "32-57.image",
       "userData": {
         "gltfIndex": 57,
         "fixAlphaTransparencyArtifacts": true,
@@ -2908,12 +2852,12 @@
       ],
       "subMetas": {}
     },
-    "f5ec0": {
+    "4550a": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f5ec0",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@4550a",
       "displayName": "",
-      "id": "f5ec0",
-      "name": "Image_1-58.image",
+      "id": "4550a",
+      "name": "30-58.image",
       "userData": {
         "gltfIndex": 58,
         "fixAlphaTransparencyArtifacts": true,
@@ -2928,74 +2872,14 @@
       ],
       "subMetas": {}
     },
-    "2c661": {
+    "aa7fc": {
       "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2c661",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@aa7fc",
       "displayName": "",
-      "id": "2c661",
-      "name": "Image_0-59.image",
+      "id": "aa7fc",
+      "name": "29-59.image",
       "userData": {
         "gltfIndex": 59,
-        "fixAlphaTransparencyArtifacts": true,
-        "hasAlpha": false,
-        "type": "texture"
-      },
-      "ver": "1.0.3",
-      "imported": true,
-      "files": [
-        ".jpg",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "56fc4": {
-      "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@56fc4",
-      "displayName": "",
-      "id": "56fc4",
-      "name": "41-60.image",
-      "userData": {
-        "gltfIndex": 60,
-        "fixAlphaTransparencyArtifacts": true,
-        "hasAlpha": false,
-        "type": "texture"
-      },
-      "ver": "1.0.3",
-      "imported": true,
-      "files": [
-        ".jpg",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "fc037": {
-      "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@fc037",
-      "displayName": "",
-      "id": "fc037",
-      "name": "42-61.image",
-      "userData": {
-        "gltfIndex": 61,
-        "fixAlphaTransparencyArtifacts": true,
-        "hasAlpha": false,
-        "type": "texture"
-      },
-      "ver": "1.0.3",
-      "imported": true,
-      "files": [
-        ".jpg",
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "bcaf1": {
-      "importer": "gltf-embeded-image",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bcaf1",
-      "displayName": "",
-      "id": "bcaf1",
-      "name": "43-62.image",
-      "userData": {
-        "gltfIndex": 62,
         "fixAlphaTransparencyArtifacts": true,
         "hasAlpha": false,
         "type": "texture"
@@ -3390,7 +3274,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f54c0"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c22c1"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3413,7 +3297,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@57030"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f6d6e"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3436,7 +3320,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@483da"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b224c"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3459,7 +3343,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b963f"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@8f0ab"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3482,7 +3366,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@78029"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@6fc9e"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3505,7 +3389,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bbe09"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@cb3a5"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3528,7 +3412,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@9feba"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b3b5b"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3551,7 +3435,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@07c04"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d4dd9"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3574,7 +3458,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@4af32"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1c55b"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3597,7 +3481,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d873f"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@6d527"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3620,7 +3504,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f96c9"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@84b66"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3643,7 +3527,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b8848"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@8581d"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3666,7 +3550,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@be5f9"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@52af7"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3689,7 +3573,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@55814"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@464ab"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3712,7 +3596,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d6b92"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@65085"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3735,7 +3619,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@29e01"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@118e1"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3758,7 +3642,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@e3136"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@5569e"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3781,7 +3665,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d916a"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@dcf7f"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3804,7 +3688,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@7e2c0"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@9c697"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3827,7 +3711,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b5dbc"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b2ef7"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3850,7 +3734,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@03aa6"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2b641"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3873,7 +3757,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@90df5"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bc6c9"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3896,7 +3780,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b188e"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@09cac"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3919,7 +3803,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@e3d10"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c6628"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3942,7 +3826,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f1da8"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bbb86"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3965,7 +3849,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@35301"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@afba8"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -3988,7 +3872,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@7be40"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@acf32"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -4011,7 +3895,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@73e37"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@0303e"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -4034,7 +3918,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@37232"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2125b"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -4057,7 +3941,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@72f85"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bfe01"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -4080,7 +3964,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a5e03"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@49969"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -4103,7 +3987,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@20ee5"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f788e"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -4126,7 +4010,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@0276f"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@462c2"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -4149,7 +4033,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@eb61a"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1c255"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -4172,76 +4056,7 @@
         "mipfilter": "linear",
         "anisotropy": 0,
         "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f5ec0"
-      },
-      "ver": "1.0.22",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "a452d": {
-      "importer": "texture",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a452d",
-      "displayName": "",
-      "id": "a452d",
-      "name": "UnnamedTexture-60.texture",
-      "userData": {
-        "wrapModeS": "repeat",
-        "wrapModeT": "repeat",
-        "minfilter": "linear",
-        "magfilter": "linear",
-        "mipfilter": "linear",
-        "anisotropy": 0,
-        "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@56fc4"
-      },
-      "ver": "1.0.22",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "c6bab": {
-      "importer": "texture",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c6bab",
-      "displayName": "",
-      "id": "c6bab",
-      "name": "UnnamedTexture-61.texture",
-      "userData": {
-        "wrapModeS": "repeat",
-        "wrapModeT": "repeat",
-        "minfilter": "linear",
-        "magfilter": "linear",
-        "mipfilter": "linear",
-        "anisotropy": 0,
-        "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@fc037"
-      },
-      "ver": "1.0.22",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "7fe40": {
-      "importer": "texture",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@7fe40",
-      "displayName": "",
-      "id": "7fe40",
-      "name": "UnnamedTexture-62.texture",
-      "userData": {
-        "wrapModeS": "repeat",
-        "wrapModeT": "repeat",
-        "minfilter": "linear",
-        "magfilter": "linear",
-        "mipfilter": "linear",
-        "anisotropy": 0,
-        "isUuid": true,
-        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bcaf1"
+        "imageUuidOrDatabaseUri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@4550a"
       },
       "ver": "1.0.22",
       "imported": true,
@@ -4570,166 +4385,6 @@
       ],
       "subMetas": {}
     },
-    "b27c6": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b27c6",
-      "displayName": "",
-      "id": "b27c6",
-      "name": "baked_号码牌_01.material",
-      "userData": {
-        "gltfIndex": 20
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "019e5": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@019e5",
-      "displayName": "",
-      "id": "019e5",
-      "name": "baked_号码牌_02.material",
-      "userData": {
-        "gltfIndex": 21
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "a1e52": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a1e52",
-      "displayName": "",
-      "id": "a1e52",
-      "name": "baked_号码牌_03.material",
-      "userData": {
-        "gltfIndex": 22
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "3bb91": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@3bb91",
-      "displayName": "",
-      "id": "3bb91",
-      "name": "baked_号码牌_04.material",
-      "userData": {
-        "gltfIndex": 23
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "4ebff": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@4ebff",
-      "displayName": "",
-      "id": "4ebff",
-      "name": "baked_号码牌_05.material",
-      "userData": {
-        "gltfIndex": 24
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "ac2f5": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@ac2f5",
-      "displayName": "",
-      "id": "ac2f5",
-      "name": "baked_号码牌_06.material",
-      "userData": {
-        "gltfIndex": 25
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "1266a": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1266a",
-      "displayName": "",
-      "id": "1266a",
-      "name": "baked_号码牌_07.material",
-      "userData": {
-        "gltfIndex": 26
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "900df": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@900df",
-      "displayName": "",
-      "id": "900df",
-      "name": "baked_放大镜_圈.material",
-      "userData": {
-        "gltfIndex": 27
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "f1cbf": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f1cbf",
-      "displayName": "",
-      "id": "f1cbf",
-      "name": "baked_放大镜_柄.material",
-      "userData": {
-        "gltfIndex": 28
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "0847f": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@0847f",
-      "displayName": "",
-      "id": "0847f",
-      "name": "镜片.material",
-      "userData": {
-        "gltfIndex": 29
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
     "82a87": {
       "importer": "gltf-material",
       "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@82a87",
@@ -4737,7 +4392,7 @@
       "id": "82a87",
       "name": "baked_桌裙_前.material",
       "userData": {
-        "gltfIndex": 30
+        "gltfIndex": 20
       },
       "ver": "1.0.14",
       "imported": true,
@@ -4753,7 +4408,7 @@
       "id": "9e3ec",
       "name": "baked_桌裙_左.material",
       "userData": {
-        "gltfIndex": 32
+        "gltfIndex": 22
       },
       "ver": "1.0.14",
       "imported": true,
@@ -4769,103 +4424,7 @@
       "id": "e07a1",
       "name": "baked_桌面_绒布.material",
       "userData": {
-        "gltfIndex": 33
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "cff31": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@cff31",
-      "displayName": "",
-      "id": "cff31",
-      "name": "baked_登记单_0.material",
-      "userData": {
-        "gltfIndex": 34
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "fda3e": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@fda3e",
-      "displayName": "",
-      "id": "fda3e",
-      "name": "baked_登记单_1.material",
-      "userData": {
-        "gltfIndex": 35
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "7ab08": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@7ab08",
-      "displayName": "",
-      "id": "7ab08",
-      "name": "baked_登记单_2.material",
-      "userData": {
-        "gltfIndex": 36
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "b7d57": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b7d57",
-      "displayName": "",
-      "id": "b7d57",
-      "name": "baked_登记单_3.material",
-      "userData": {
-        "gltfIndex": 37
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "cd591": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@cd591",
-      "displayName": "",
-      "id": "cd591",
-      "name": "baked_登记单_4.material",
-      "userData": {
-        "gltfIndex": 38
-      },
-      "ver": "1.0.14",
-      "imported": true,
-      "files": [
-        ".json"
-      ],
-      "subMetas": {}
-    },
-    "aea55": {
-      "importer": "gltf-material",
-      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@aea55",
-      "displayName": "",
-      "id": "aea55",
-      "name": "baked_登记单_5.material",
-      "userData": {
-        "gltfIndex": 39
+        "gltfIndex": 23
       },
       "ver": "1.0.14",
       "imported": true,
@@ -4881,7 +4440,7 @@
       "id": "a51c1",
       "name": "baked_长椅_座面.material",
       "userData": {
-        "gltfIndex": 40
+        "gltfIndex": 24
       },
       "ver": "1.0.14",
       "imported": true,
@@ -4897,7 +4456,7 @@
       "id": "c2c1e",
       "name": "baked_长椅_腿_1.1.material",
       "userData": {
-        "gltfIndex": 41
+        "gltfIndex": 25
       },
       "ver": "1.0.14",
       "imported": true,
@@ -4913,7 +4472,7 @@
       "id": "3a9ed",
       "name": "baked_长椅_腿_-0.5.material",
       "userData": {
-        "gltfIndex": 42
+        "gltfIndex": 26
       },
       "ver": "1.0.14",
       "imported": true,
@@ -4929,7 +4488,7 @@
       "id": "ae2e2",
       "name": "tripo_mat_16d80b58-1995-4dc1-8a83-9aa8929e1130.material",
       "userData": {
-        "gltfIndex": 43
+        "gltfIndex": 27
       },
       "ver": "1.0.14",
       "imported": true,
@@ -4945,7 +4504,7 @@
       "id": "778c3",
       "name": "baked_柜顶.material",
       "userData": {
-        "gltfIndex": 46
+        "gltfIndex": 30
       },
       "ver": "1.0.14",
       "imported": true,
@@ -4961,7 +4520,7 @@
       "id": "651d7",
       "name": "baked_展柜方彝_座.material",
       "userData": {
-        "gltfIndex": 48
+        "gltfIndex": 32
       },
       "ver": "1.0.14",
       "imported": true,
@@ -4977,7 +4536,7 @@
       "id": "d0982",
       "name": "baked_展柜觥_台.material",
       "userData": {
-        "gltfIndex": 50
+        "gltfIndex": 34
       },
       "ver": "1.0.14",
       "imported": true,
@@ -4993,7 +4552,7 @@
       "id": "14ff1",
       "name": "baked_展柜觥_座.material",
       "userData": {
-        "gltfIndex": 51
+        "gltfIndex": 35
       },
       "ver": "1.0.14",
       "imported": true,
@@ -5009,7 +4568,7 @@
       "id": "9fabe",
       "name": "baked_展柜觥_顶.material",
       "userData": {
-        "gltfIndex": 52
+        "gltfIndex": 36
       },
       "ver": "1.0.14",
       "imported": true,
@@ -5025,7 +4584,7 @@
       "id": "3f3af",
       "name": "文物_方彝_材质.material",
       "userData": {
-        "gltfIndex": 53
+        "gltfIndex": 37
       },
       "ver": "1.0.14",
       "imported": true,
@@ -5041,7 +4600,7 @@
       "id": "e451b",
       "name": "文物_方彝_材质.001.material",
       "userData": {
-        "gltfIndex": 54
+        "gltfIndex": 38
       },
       "ver": "1.0.14",
       "imported": true,
@@ -5057,7 +4616,7 @@
       "id": "afb84",
       "name": "文物_觥_材质.material",
       "userData": {
-        "gltfIndex": 55
+        "gltfIndex": 39
       },
       "ver": "1.0.14",
       "imported": true,
@@ -5073,7 +4632,7 @@
       "id": "d306c",
       "name": "文物_觥_材质.001.material",
       "userData": {
-        "gltfIndex": 56
+        "gltfIndex": 40
       },
       "ver": "1.0.14",
       "imported": true,
@@ -5089,7 +4648,7 @@
       "id": "f6a67",
       "name": "灯带.material",
       "userData": {
-        "gltfIndex": 57
+        "gltfIndex": 41
       },
       "ver": "1.0.14",
       "imported": true,
@@ -5105,7 +4664,7 @@
       "id": "18dbe",
       "name": "baked_说明牌_卡槽.material",
       "userData": {
-        "gltfIndex": 58
+        "gltfIndex": 42
       },
       "ver": "1.0.14",
       "imported": true,
@@ -5121,7 +4680,183 @@
       "id": "d70a8",
       "name": "baked_说明牌_面板.material",
       "userData": {
-        "gltfIndex": 60
+        "gltfIndex": 44
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "48e19": {
+      "importer": "gltf-material",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@48e19",
+      "displayName": "",
+      "id": "48e19",
+      "name": "baked_道具_便签.material",
+      "userData": {
+        "gltfIndex": 45
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7042b": {
+      "importer": "gltf-material",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@7042b",
+      "displayName": "",
+      "id": "7042b",
+      "name": "baked_道具_凳子_0.material",
+      "userData": {
+        "gltfIndex": 46
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "add98": {
+      "importer": "gltf-material",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@add98",
+      "displayName": "",
+      "id": "add98",
+      "name": "baked_道具_凳子_1.material",
+      "userData": {
+        "gltfIndex": 47
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d9c80": {
+      "importer": "gltf-material",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d9c80",
+      "displayName": "",
+      "id": "d9c80",
+      "name": "baked_道具_台灯.material",
+      "userData": {
+        "gltfIndex": 48
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a4562": {
+      "importer": "gltf-material",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a4562",
+      "displayName": "",
+      "id": "a4562",
+      "name": "baked_道具_夹板.material",
+      "userData": {
+        "gltfIndex": 49
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "244ca": {
+      "importer": "gltf-material",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@244ca",
+      "displayName": "",
+      "id": "244ca",
+      "name": "baked_道具_放大镜.material",
+      "userData": {
+        "gltfIndex": 50
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f618b": {
+      "importer": "gltf-material",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f618b",
+      "displayName": "",
+      "id": "f618b",
+      "name": "baked_道具_文具.material",
+      "userData": {
+        "gltfIndex": 51
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5e9c8": {
+      "importer": "gltf-material",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@5e9c8",
+      "displayName": "",
+      "id": "5e9c8",
+      "name": "baked_道具_木盘.material",
+      "userData": {
+        "gltfIndex": 52
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b0f6e": {
+      "importer": "gltf-material",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b0f6e",
+      "displayName": "",
+      "id": "b0f6e",
+      "name": "baked_道具_眼镜.material",
+      "userData": {
+        "gltfIndex": 53
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "54b78": {
+      "importer": "gltf-material",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@54b78",
+      "displayName": "",
+      "id": "54b78",
+      "name": "baked_道具_铜瓶.material",
+      "userData": {
+        "gltfIndex": 55
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c3e85": {
+      "importer": "gltf-material",
+      "uuid": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c3e85",
+      "displayName": "",
+      "id": "c3e85",
+      "name": "baked_道具_青花瓶.material",
+      "userData": {
+        "gltfIndex": 56
       },
       "ver": "1.0.14",
       "imported": true,
@@ -5234,172 +4969,160 @@
         "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@67a4c"
       },
       {
-        "name": "21",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f54c0"
-      },
-      {
         "name": "22",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@57030"
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c22c1"
       },
       {
-        "name": "23",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@483da"
-      },
-      {
-        "name": "24",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b963f"
-      },
-      {
-        "name": "25",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@78029"
-      },
-      {
-        "name": "26",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bbe09"
-      },
-      {
-        "name": "27",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@9feba"
-      },
-      {
-        "name": "28",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2c13f"
-      },
-      {
-        "name": "29",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1a8e6"
-      },
-      {
-        "name": "30",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@07c04"
-      },
-      {
-        "name": "31",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@4af32"
-      },
-      {
-        "name": "32",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d873f"
-      },
-      {
-        "name": "33",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f96c9"
-      },
-      {
-        "name": "34",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b8848"
-      },
-      {
-        "name": "35",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@be5f9"
-      },
-      {
-        "name": "37",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@55814"
-      },
-      {
-        "name": "36",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d6b92"
+        "name": "21",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f6d6e"
       },
       {
         "name": "tripo_image_16d80b58-1995-4dc1-8a83-9aa8929e1130_0_0",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@29e01"
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b224c"
       },
       {
-        "name": "38",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@e3136"
+        "name": "23",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@8f0ab"
       },
       {
-        "name": "39",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@3632d"
+        "name": "24",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@6fc9e"
       },
       {
-        "name": "40",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d916a"
-      },
-      {
-        "name": "45",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@7e2c0"
-      },
-      {
-        "name": "44",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b5dbc"
-      },
-      {
-        "name": "46",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@03aa6"
-      },
-      {
-        "name": "48",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@90df5"
-      },
-      {
-        "name": "47",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b188e"
-      },
-      {
-        "name": "49",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@e3d10"
-      },
-      {
-        "name": "Image_2",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f1da8"
-      },
-      {
-        "name": "Image_1",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@35301"
-      },
-      {
-        "name": "Image_0",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@7be40"
-      },
-      {
-        "name": "Image_2",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@73e37"
-      },
-      {
-        "name": "Image_1",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@37232"
-      },
-      {
-        "name": "Image_0",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@72f85"
-      },
-      {
-        "name": "Image_2",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a5e03"
-      },
-      {
-        "name": "Image_1",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@20ee5"
-      },
-      {
-        "name": "Image_0",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@0276f"
-      },
-      {
-        "name": "Image_2",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@eb61a"
-      },
-      {
-        "name": "Image_1",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f5ec0"
-      },
-      {
-        "name": "Image_0",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2c661"
-      },
-      {
-        "name": "41",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@56fc4"
+        "name": "25",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@cb3a5"
       },
       {
         "name": "42",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@fc037"
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b3b5b"
+      },
+      {
+        "name": "41",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@725c3"
       },
       {
         "name": "43",
-        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bcaf1"
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@3ae70"
+      },
+      {
+        "name": "45",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d4dd9"
+      },
+      {
+        "name": "44",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1c55b"
+      },
+      {
+        "name": "46",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@6d527"
+      },
+      {
+        "name": "Image_2",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@84b66"
+      },
+      {
+        "name": "Image_1",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@8581d"
+      },
+      {
+        "name": "Image_0",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@52af7"
+      },
+      {
+        "name": "Image_2",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@464ab"
+      },
+      {
+        "name": "Image_1",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@65085"
+      },
+      {
+        "name": "Image_0",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@118e1"
+      },
+      {
+        "name": "Image_2",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@5569e"
+      },
+      {
+        "name": "Image_1",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b8f01"
+      },
+      {
+        "name": "Image_0",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@dcf7f"
+      },
+      {
+        "name": "Image_2",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@9c697"
+      },
+      {
+        "name": "Image_1",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b2ef7"
+      },
+      {
+        "name": "Image_0",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2b641"
+      },
+      {
+        "name": "26",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bc6c9"
+      },
+      {
+        "name": "27",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@09cac"
+      },
+      {
+        "name": "28",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c6628"
+      },
+      {
+        "name": "37",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bbb86"
+      },
+      {
+        "name": "39",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@afba8"
+      },
+      {
+        "name": "40",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@acf32"
+      },
+      {
+        "name": "35",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@0303e"
+      },
+      {
+        "name": "36",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2125b"
+      },
+      {
+        "name": "33",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bfe01"
+      },
+      {
+        "name": "38",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@49969"
+      },
+      {
+        "name": "31",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f788e"
+      },
+      {
+        "name": "34",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@462c2"
+      },
+      {
+        "name": "32",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1c255"
+      },
+      {
+        "name": "30",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@4550a"
+      },
+      {
+        "name": "29",
+        "uri": "eef78a50-6533-4e3d-a6f7-15ab93fc1083@aa7fc"
       }
     ],
     "lods": {
@@ -5446,26 +5169,10 @@
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@774a6",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@fadb4",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@48a16",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@bf7c4",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@af686",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@8fc98",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@29341",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1e912",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@03130",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@cc8cf",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@58041",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1f532",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@49b7c",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@82188",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@93b88",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@4e6e9",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2bbda",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@cb222",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f50ae",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@21030",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d8cb2",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@8200c",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@58e8e",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@043d1",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@724e9",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@fec62",
@@ -5478,30 +5185,42 @@
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@6bd83",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@77545",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@3927b",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@41ac8",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@97b51",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2f6d1",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@53dde",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c2d4f",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2e7eb",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@e97c4",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@73684",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@cf1a7",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@0842b",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@ef8a8",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@febc4",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c6e33",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@97b51",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@fd4a2",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@45f73",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@88b23",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@cf1a7",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@73684",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c172e",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@53dde",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@0a48a",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2e7eb",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c172e",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@e97c4",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1ed8d",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f051b",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@0842b",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@88b23",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@09513",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@17dd0",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@181b3",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@65559",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@53778",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a0973",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@43538"
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@43538",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@53b65",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@344db",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a5f8b",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a8010",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@93f42",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@597d3",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@fd4a2",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@aeaac",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@e0f76",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@dfbab",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2e991",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@10a81"
       ],
       "skeletons": [],
       "textures": [
@@ -5564,10 +5283,7 @@
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@97de0",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@3a6b4",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@9656a",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@63908",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a452d",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c6bab",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@7fe40"
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@63908"
       ],
       "materials": [
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@2e556",
@@ -5590,26 +5306,10 @@
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@8c86f",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@258f6",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@537b2",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b27c6",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@019e5",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a1e52",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@3bb91",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@4ebff",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@ac2f5",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@1266a",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@900df",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f1cbf",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@0847f",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@82a87",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@24834",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@9e3ec",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@e07a1",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@cff31",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@fda3e",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@7ab08",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b7d57",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@cd591",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@aea55",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a51c1",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c2c1e",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@3a9ed",
@@ -5630,7 +5330,19 @@
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f6a67",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@18dbe",
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@69477",
-        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d70a8"
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d70a8",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@48e19",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@7042b",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@add98",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@d9c80",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@a4562",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@244ca",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@f618b",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@5e9c8",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@b0f6e",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@56233",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@54b78",
+        "eef78a50-6533-4e3d-a6f7-15ab93fc1083@c3e85"
       ],
       "scenes": [
         "eef78a50-6533-4e3d-a6f7-15ab93fc1083@67df5"

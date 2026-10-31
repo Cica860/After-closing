@@ -43,3 +43,7 @@ impact-sounds、interface-sounds、rpg-audio 三个包，各自目录里有 Lice
 | 脚步 | footstep_concrete_* |
 
 还缺：空展厅环境音、三段配乐（安静 / 不安 / 舒展）——Pixabay 音乐没有接口，另找或手动下载。
+
+## 道具模型（Poly Haven，CC0）
+
+`blender/scripts/fetch_models.py` 下载到 `blender/models/`（不进 git）：antique_ceramic_vase_01（青花瓶）、brass_vase_01、carved_wooden_plate、tea_set_01、magnifying_glass_01、round_spectacles、desk_lamp_arm_01（染深色）、clipboard、office_notepads、stationery_supplies、chinese_stool。摆放见 `sc1_bake.py` 的"鉴定长桌"一节。
