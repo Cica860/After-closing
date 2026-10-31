@@ -1,0 +1,143 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "ff22af9d-c868-4630-8f52-c1cc3afef300",
+  "files": [],
+  "subMetas": {
+    "59853": {
+      "importer": "gltf-embeded-image",
+      "uuid": "ff22af9d-c868-4630-8f52-c1cc3afef300@59853",
+      "displayName": "",
+      "id": "59853",
+      "name": "tripo_image_ebeb9c2b-dba4-466d-b3ca-f442a794fff2_0_0.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".jpg",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e9858": {
+      "importer": "gltf-mesh",
+      "uuid": "ff22af9d-c868-4630-8f52-c1cc3afef300@e9858",
+      "displayName": "",
+      "id": "e9858",
+      "name": "bojuli.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 20000
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e39f7": {
+      "importer": "texture",
+      "uuid": "ff22af9d-c868-4630-8f52-c1cc3afef300@e39f7",
+      "displayName": "",
+      "id": "e39f7",
+      "name": "UnnamedTexture.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ff22af9d-c868-4630-8f52-c1cc3afef300@59853"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "da454": {
+      "importer": "gltf-material",
+      "uuid": "ff22af9d-c868-4630-8f52-c1cc3afef300@da454",
+      "displayName": "",
+      "id": "da454",
+      "name": "tripo_mat_ebeb9c2b-dba4-466d-b3ca-f442a794fff2.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "85a88": {
+      "importer": "gltf-scene",
+      "uuid": "ff22af9d-c868-4630-8f52-c1cc3afef300@85a88",
+      "displayName": "",
+      "id": "85a88",
+      "name": "bojuli.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "tripo_image_ebeb9c2b-dba4-466d-b3ca-f442a794fff2_0_0",
+        "uri": "ff22af9d-c868-4630-8f52-c1cc3afef300@59853"
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "ff22af9d-c868-4630-8f52-c1cc3afef300@e9858"
+      ],
+      "skeletons": [],
+      "textures": [
+        "ff22af9d-c868-4630-8f52-c1cc3afef300@e39f7"
+      ],
+      "materials": [
+        "ff22af9d-c868-4630-8f52-c1cc3afef300@da454"
+      ],
+      "scenes": [
+        "ff22af9d-c868-4630-8f52-c1cc3afef300@85a88"
+      ]
+    }
+  }
+}

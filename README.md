@@ -27,7 +27,7 @@ docs/
   讨论记录与决策.md         讨论过程、决策理由、被否决的方案（按日期追加）
   archive/                 已弃用的方案，仅作历史记录
 game/                     Cocos Creator 3.8.8 工程（微信小游戏 + H5）
-  assets/models/           修整好的 GLB（文物、场景），直接给 Cocos 用
+  assets/resources/models/ 修整好的 GLB（文物、场景），运行时 resources.load
 art_ref/                  美术参考：_inbox/ 是生图交付收件箱，审图记录.md 是审图结果
   style/ SC1_大堂/ SC2_燕都/ SC3_修复室/ 伯矩鬲/ 堇鼎/ 角色/
   tripo/                   Tripo 生成的原始 GLB + 审核渲染
@@ -54,7 +54,7 @@ tools/remote/             远程操控搭档 Mac 的脚本（豆包、Tripo）
 - [x] 序章、第一展厅伯矩鬲 逐屏脚本 v0.1（中期汇报演示内容）
 - [x] 美术制作脚本 v0.1（参照小王子教程）
 - [x] 风格定稿（风格 B）、三个场景参考图与补视角、鬲灵 / 鼎灵角色表（2026-10-18）
-- [x] 伯矩鬲、堇鼎：照片 → 多视图 → Tripo → Blender 修整，GLB 进 `game/assets/models/`
+- [x] 伯矩鬲、堇鼎：照片 → 多视图 → Tripo → Blender 修整，GLB 进 `game/assets/resources/models/`
 - [x] SC1 大堂 Blender 白模 v1
 - [ ] Cocos 序章垂直切片 + 混元接入（详见 `docs/进度与待办.md`）
 - [ ] 史实与文物信息核对（文档中标 ⚠️ 的条目）

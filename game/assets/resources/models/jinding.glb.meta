@@ -1,0 +1,143 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "c17342a5-0792-4224-a3c8-390d3cf5cc5a",
+  "files": [],
+  "subMetas": {
+    "390f3": {
+      "importer": "gltf-mesh",
+      "uuid": "c17342a5-0792-4224-a3c8-390d3cf5cc5a@390f3",
+      "displayName": "",
+      "id": "390f3",
+      "name": "jinding.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 20000
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "818cd": {
+      "importer": "gltf-embeded-image",
+      "uuid": "c17342a5-0792-4224-a3c8-390d3cf5cc5a@818cd",
+      "displayName": "",
+      "id": "818cd",
+      "name": "tripo_image_16d80b58-1995-4dc1-8a83-9aa8929e1130_0_0.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".jpg",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e39f7": {
+      "importer": "texture",
+      "uuid": "c17342a5-0792-4224-a3c8-390d3cf5cc5a@e39f7",
+      "displayName": "",
+      "id": "e39f7",
+      "name": "UnnamedTexture.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "linear",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "c17342a5-0792-4224-a3c8-390d3cf5cc5a@818cd"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ae2e2": {
+      "importer": "gltf-material",
+      "uuid": "c17342a5-0792-4224-a3c8-390d3cf5cc5a@ae2e2",
+      "displayName": "",
+      "id": "ae2e2",
+      "name": "tripo_mat_16d80b58-1995-4dc1-8a83-9aa8929e1130.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d4b5c": {
+      "importer": "gltf-scene",
+      "uuid": "c17342a5-0792-4224-a3c8-390d3cf5cc5a@d4b5c",
+      "displayName": "",
+      "id": "d4b5c",
+      "name": "jinding.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "tripo_image_16d80b58-1995-4dc1-8a83-9aa8929e1130_0_0",
+        "uri": "c17342a5-0792-4224-a3c8-390d3cf5cc5a@818cd"
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "c17342a5-0792-4224-a3c8-390d3cf5cc5a@390f3"
+      ],
+      "skeletons": [],
+      "textures": [
+        "c17342a5-0792-4224-a3c8-390d3cf5cc5a@e39f7"
+      ],
+      "materials": [
+        "c17342a5-0792-4224-a3c8-390d3cf5cc5a@ae2e2"
+      ],
+      "scenes": [
+        "c17342a5-0792-4224-a3c8-390d3cf5cc5a@d4b5c"
+      ]
+    }
+  }
+}
