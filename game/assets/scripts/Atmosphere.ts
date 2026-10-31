@@ -1,7 +1,7 @@
 /**
  * 大堂氛围层（对照 art_ref/style/风格定稿.png）
  * - 后处理泛光 + 线性雾
- * - 赭石壁画墙（有 resources/textures/mural 贴图就用，没有先用程序生成的占位）
+ * - 赭石壁画墙（resources/textures/mural_far、mural_right，GPT 生成；缺失时用程序画的占位）
  * - 应急灯光晕与地面倒影、射灯光柱、浮尘、贴地墨雾
  * - 两侧远柜亮起来并摆背景文物、长桌上发光的铜钱（占位，等大元通宝 3D）
  * 贴图全部运行时用 canvas 画：浏览器可用；微信小游戏要换成 wx.createCanvas 或正式贴图
@@ -10,7 +10,7 @@
  */
 import {
     _decorator, Component, Node, Camera, Color, director, Material, MeshRenderer, Texture2D, ImageAsset,
-    utils, primitives, Vec3, Quat, SphereLight, resources, instantiate, Prefab, Mesh,
+    utils, primitives, Vec3, Vec4, Quat, SphereLight, resources, instantiate, Prefab, Mesh,
 } from 'cc';
 const { ccclass } = _decorator;
 
@@ -245,28 +245,38 @@ export class Atmosphere extends Component {
         }
     }
 
-    /** 远墙门右侧、右墙各一幅壁画；用标准材质让射灯和应急灯能照到 */
+    /**
+     * 远墙门右侧、右墙各一幅壁画（GPT 生成，art_ref/壁画/）；贴图缺失时用程序画的占位
+     * 用标准材质让灯能照到，同一张图再当弱自发光，模拟洗墙灯
+     */
     private setupMurals() {
-        const place = (tex: Texture2D) => {
+        // flip：card 网格的 V 和图片相反；程序占位图画的时候已翻过，真图片要在材质里翻
+        const make = (tex: Texture2D, flip: boolean) => {
             const m = new Material();
-            // 墙上没有灯直射：同一张图再当自发光贴图，弱自发光模拟洗墙灯
             m.initialize({ effectName: 'builtin-standard', defines: { USE_ALBEDO_MAP: true, USE_EMISSIVE_MAP: true } });
             m.setProperty('mainTexture', tex);
             m.setProperty('emissiveMap', tex);
             m.setProperty('emissiveScale', new Vec3(0.14, 0.14, 0.14));
             m.setProperty('roughness', 0.85);
             m.setProperty('metallic', 0);
-            // 远墙：门在 x -4.4 ~ -2.0、应急灯在 x -1.16，壁画放 x -0.8 ~ 5.6，高 0.5 ~ 3.6
+            if (flip) m.setProperty('tilingOffset', new Vec4(1, -1, 0, 1));
+            return m;
+        };
+        const load = (path: string, place: (m: Material) => void) =>
+            resources.load(path, Texture2D, (err, tex) => place(err ? make(muralTex(), false) : make(tex, true)));
+        // 远墙：门在 x -4.4 ~ -2.0、应急灯在 x -1.16，壁画放 x -0.8 ~ 5.6，高 0.5 ~ 3.6；墙厚 0.2，内表面在 ±5.9
+        load('textures/mural_far/texture', (m) => {
             const far = this.card('壁画_远墙', m);
-            far.setPosition(2.4, 2.05, -5.88);  // 墙厚 0.2，内表面在 ±5.9
-            far.setScale(6.4, 3.1, 1);
-            // 右墙：面朝 -X
+            far.setPosition(2.4, 2.05, -5.88);
+            far.setScale(6.4, 3.2, 1);
+        });
+        // 右墙：面朝 -X
+        load('textures/mural_right/texture', (m) => {
             const right = this.card('壁画_右墙', m);
             right.setPosition(5.88, 2.05, -1.5);
             right.setRotationFromEuler(0, -90, 0);
-            right.setScale(7.0, 3.1, 1);
-        };
-        resources.load('textures/mural/texture', Texture2D, (err, tex) => place(err ? muralTex() : tex));
+            right.setScale(6.4, 3.2, 1);
+        });
     }
 
     /** 应急灯：灯牌光晕 + 地面竖条倒影（风格定稿里最显眼的绿光） */
