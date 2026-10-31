@@ -404,7 +404,7 @@ export class Atmosphere extends Component {
         m.setProperty('emissive', new Color(255, 190, 90, 255));
         m.setProperty('emissiveScale', new Vec3(0.2, 0.2, 0.2));
         mr.setSharedMaterial(m, 0);
-        const halo = this.card('铜钱光晕', this.unlit(dotTex(), new Color(255, 200, 110, 60), true));
+        const halo = this.card('铜钱光晕', this.unlit(dotTex(), new Color(255, 200, 110, 40), true));
         halo.setPosition(-1.05, 0.8, 2.25);
         halo.setRotationFromEuler(-90, 0, 0);
         halo.setScale(0.45, 0.45, 1);
@@ -447,7 +447,7 @@ export class Atmosphere extends Component {
         }
         // 铜钱呼吸光
         if (this.coinHalo) {
-            const s = 0.42 + Math.sin(this.t * 1.6) * 0.05;
+            const s = 0.28 + Math.sin(this.t * 1.6) * 0.03;
             this.coinHalo.setScale(s, s, 1);
         }
     }

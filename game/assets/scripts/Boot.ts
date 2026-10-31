@@ -7,7 +7,7 @@
  * - URL 参数 ?cam=main|close 切机位；?sph=&spot=&amb=&dir= 调灯光倍率；?bloom=&fog=&mist= 调氛围（0 关闭）；?still=1 关镜头呼吸（截图对比用）
  * @author xiaming
  */
-import { _decorator, Component, Node, Prefab, instantiate, resources, director, Camera, Color, SphereLight, SpotLight, DirectionalLight, Vec3, Quat, sys, MeshRenderer, Material } from 'cc';
+import { _decorator, Component, Node, Prefab, instantiate, resources, director, Camera, Color, SphereLight, SpotLight, DirectionalLight, Vec3, Quat, sys, MeshRenderer, Material, profiler } from 'cc';
 import { Atmosphere } from './Atmosphere';
 const { ccclass } = _decorator;
 
@@ -15,6 +15,13 @@ const { ccclass } = _decorator;
 const CAM_YFOV: Record<string, number> = {
     cam_main: 1.2870022,
     cam_close: 0.9500216,
+};
+
+/** GLB 里没有的机位：位置、注视点、竖直视场角（度）。坐标见 sc1_lobby.glb 节点包围盒 */
+const CAM_PRESET: Record<string, { pos: Vec3; look: Vec3; fov: number }> = {
+    cam_coin: { pos: new Vec3(-1.05, 1.25, 2.62), look: new Vec3(-1.05, 0.79, 2.22), fov: 40 },  // P3 擦钱币：长桌桌面
+    cam_plate: { pos: new Vec3(1.55, 1.28, 0.6), look: new Vec3(1.55, 1.05, -0.05), fov: 42 },   // P5/P9 说明牌
+    cam_door: { pos: new Vec3(-3.0, 1.6, -2.4), look: new Vec3(-3.2, 1.45, -5.9), fov: 55 },      // P2 玻璃门
 };
 
 @ccclass('Boot')
@@ -37,6 +44,8 @@ export class Boot extends Component {
     }
 
     start() {
+        // 调试包默认带帧率面板，截图和出底稿时碍事：?stats=1 才显示
+        if (this.param('stats') !== '1') profiler.hideStats();
         this.setupCamera();
         this.setupAmbient();
         resources.load('models/sc1_lobby/sc1_lobby', Prefab, (err, prefab) => {
@@ -48,6 +57,7 @@ export class Boot extends Component {
             director.getScene()!.addChild(this.lobby);
             this.setupLights(this.lobby);
             this.fixGlass(this.lobby);
+            this.useBaked(this.lobby);
             this.useCam(this.camName());
             this.node.addComponent(Atmosphere).init(this.lobby, this.camera!, (key) => this.k(key));
             console.log('[Boot] ready');
@@ -94,6 +104,16 @@ export class Boot extends Component {
 
     /** 把相机挪到 GLB 里同名节点的世界位姿 */
     private useCam(name: string) {
+        const preset = CAM_PRESET[name];
+        if (preset && this.camera) {
+            const n = this.camera.node;
+            n.setWorldPosition(preset.pos);
+            n.lookAt(preset.look);
+            this.camera.fov = preset.fov;
+            this.camBasePos.set(n.worldPosition);
+            this.camBaseRot.set(n.worldRotation);
+            return;
+        }
         const ref = this.lobby?.getChildByName(name);
         if (!ref || !this.camera) {
             console.warn('[Boot] 找不到机位', name);
@@ -108,6 +128,27 @@ export class Boot extends Component {
         this.camBasePos.set(pos);
         this.camBaseRot.set(rot);
         this.camera.fov = (CAM_YFOV[name] ?? 1.0) * 180 / Math.PI;
+    }
+
+    /**
+     * Blender 烘焙过的物体（材质名 baked_*）：光照已经画进贴图，换成无光照材质直接显示，
+     * 否则会被实时灯再照一遍。堇鼎、玻璃等没烘焙的继续用实时光照
+     */
+    private useBaked(root: Node) {
+        let n = 0;
+        for (const mr of root.getComponentsInChildren(MeshRenderer)) {
+            mr.sharedMaterials.forEach((m, i) => {
+                if (!m || !m.name.startsWith('baked_')) return;
+                const tex = m.getProperty('mainTexture');
+                if (!tex) return;
+                const u = new Material();
+                u.initialize({ effectName: 'builtin-unlit', technique: 0, defines: { USE_TEXTURE: true } });
+                u.setProperty('mainTexture', tex);
+                mr.setSharedMaterial(u, i);
+                n++;
+            });
+        }
+        console.log('[Boot] 烘焙材质', n);
     }
 
     /** glTF 的透明材质导进来是不透明的：玻璃、镜片换成半透明材质 */
