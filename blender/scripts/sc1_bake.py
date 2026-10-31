@@ -128,6 +128,106 @@ for o in scene.objects:
         if slot.material and slot.material.name.split(".")[0] in NEW:
             slot.material = NEW[slot.material.name.split(".")[0]]
 
+
+# ---------- 1.5 陈设：独立展柜 + 扫描文物 + 天花灯带 ----------
+SCANS = Path(__file__).resolve().parent.parent.parent / "art_ref" / "scans"
+
+
+def cube(name, size, loc, material):
+    """size 全尺寸，loc 底面中心"""
+    bpy.ops.mesh.primitive_cube_add(size=1, location=(loc[0], loc[1], loc[2] + size[2] / 2))
+    o = bpy.context.object
+    o.name = name
+    o.scale = size
+    bpy.ops.object.transform_apply(scale=True)
+    o.data.materials.append(material)
+    return o
+
+
+def emit_mat(name, color, strength):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    nt.nodes.clear()
+    b = nt.nodes.new("ShaderNodeBsdfPrincipled")
+    b.inputs["Base Color"].default_value = (*color, 1)
+    b.inputs["Emission Color"].default_value = (*color, 1)
+    b.inputs["Emission Strength"].default_value = strength
+    nt.links.new(b.outputs[0], nt.nodes.new("ShaderNodeOutputMaterial").inputs[0])
+    return m
+
+
+def scan(name, files, rot_x, height, loc, rot_z, unit=1.0, faces=20000):
+    """导入扫描文物：合并、立正、缩放到指定高度、底部落在 loc、减面"""
+    before = set(bpy.data.objects)
+    for f in files:
+        bpy.ops.import_scene.gltf(filepath=str(SCANS / f))
+    objs = [o for o in bpy.data.objects if o not in before and o.type == "MESH"]
+    bpy.ops.object.select_all(action="DESELECT")
+    for o in objs:
+        o.select_set(True)
+    bpy.context.view_layer.objects.active = objs[0]
+    bpy.ops.object.parent_clear(type="CLEAR_KEEP_TRANSFORM")
+    if len(objs) > 1:
+        bpy.ops.object.join()
+    o = bpy.context.object
+    o.name = name
+    o.rotation_mode = "XYZ"
+    o.rotation_euler = (math.radians(rot_x), 0, 0)
+    o.scale = (unit, unit, unit)
+    bpy.ops.object.transform_apply(location=False, rotation=True, scale=True)
+    pts = [Vector(c) for c in o.bound_box]
+    mn = Vector((min(p.x for p in pts), min(p.y for p in pts), min(p.z for p in pts)))
+    mx = Vector((max(p.x for p in pts), max(p.y for p in pts), max(p.z for p in pts)))
+    k = height / (mx.z - mn.z)
+    cen = Vector(((mn.x + mx.x) / 2, (mn.y + mx.y) / 2, mn.z))
+    o.data.transform(__import__("mathutils").Matrix.Scale(k, 4) @ __import__("mathutils").Matrix.Translation(-cen))
+    o.location = loc
+    o.rotation_euler = (0, 0, math.radians(rot_z))
+    dec = o.modifiers.new("dec", "DECIMATE")
+    dec.ratio = min(1.0, faces / max(len(o.data.polygons), 1))
+    bpy.ops.object.modifier_apply(modifier="dec")
+    for m in o.data.materials:
+        m.name = f"{name}_材质"
+    return o
+
+
+GLASS = bpy.data.materials.get("玻璃")
+PLINTH = bpy.data.materials.get("展台_浅石")
+LIGHTBOX = bpy.data.materials.get("柜顶灯箱")
+
+
+def showcase(tag, x, y, art):
+    """独立展柜：木底座 0.9 m + 浅石台面 + 玻璃罩 1.0 m + 顶盖灯箱 + 柜内射灯；art 是摆在台面上的物体"""
+    cube(f"展柜{tag}_座", (0.8, 0.8, 0.9), (x, y, 0), NEW["柜座_深"])
+    cube(f"展柜{tag}_台", (0.66, 0.66, 0.06), (x, y, 0.9), PLINTH)
+    gh = 1.0
+    for i, (dx, dy, sx, sy) in enumerate([(0, -0.4, 0.8, 0.01), (0, 0.4, 0.8, 0.01), (-0.4, 0, 0.01, 0.8), (0.4, 0, 0.01, 0.8)]):
+        cube(f"柜玻璃_{tag}{i}", (sx, sy, gh), (x + dx, y + dy, 0.9), GLASS)
+    cube(f"展柜{tag}_顶", (0.84, 0.84, 0.16), (x, y, 0.9 + gh), NEW["柜座_深"])
+    cube(f"柜顶灯箱_{tag}", (0.66, 0.66, 0.01), (x, y, 0.9 + gh - 0.01), LIGHTBOX)
+    L = bpy.data.lights.new(f"柜内射灯_{tag}", "SPOT")
+    L.color = (1.0, 0.8, 0.55)
+    L.energy = 45
+    L.spot_size = math.radians(50)
+    L.spot_blend = 0.5
+    lo = bpy.data.objects.new(f"柜内射灯_{tag}", L)
+    lo.location = (x, y, 0.9 + gh - 0.04)
+    scene.collection.objects.link(lo)
+    art(x, y, 0.96)
+
+
+# 主机位视野窄（水平约 ±29°），两座柜子要落在画面里、又不能挡玻璃门（门 x -4.4~-2.0, y 6）
+# 远墙左段：方彝（毫米单位、已竖直、盖已扣好）
+showcase("方彝", -0.9, 4.3, lambda x, y, z: scan("文物_方彝", ["fangyi_body.glb", "fangyi_lid.glb"], 0, 0.42, (x, y, z), 20, unit=0.001))
+# 左侧中部：觥（米单位、躺倒，绕 X 转 90° 立起）
+showcase("觥", -3.0, 1.7, lambda x, y, z: scan("文物_觥", ["gong_body.glb", "gong_lid.glb"], 90, 0.3, (x, y, z), -30))
+
+# 天花灯带：沿 Y 方向三条，弱暖光，照亮天花和墙顶（自发光物体不烘焙，Cycles 里也当光源）
+STRIP = emit_mat("灯带", (1.0, 0.8, 0.55), 0.25)
+for i, x in enumerate((-3.0, 0.5, 4.0)):
+    cube(f"灯带_{i}", (0.05, 7.0, 0.03), (x, 0.5, 4.42), STRIP)
+
 # ---------- 2. 补光（glTF 不导出面光，点光/聚光的强度也重设一遍） ----------
 
 
@@ -200,7 +300,7 @@ for name, inward in ROOM.items():
     bm.to_mesh(o.data)
     bm.free()
 
-SKIP = ("堇鼎", "玻璃", "柜玻璃", "门扇", "镜片", "应急灯", "门外夜色", "柜顶灯箱", "远柜灯")
+SKIP = ("堇鼎", "玻璃", "柜玻璃", "门扇", "镜片", "应急灯", "门外夜色", "柜顶灯箱", "远柜灯", "文物_", "灯带")
 
 
 def static_meshes():
@@ -208,7 +308,7 @@ def static_meshes():
         if o.type != "MESH" or any(o.name.startswith(s) for s in SKIP):
             continue
         mats = [s.material.name for s in o.material_slots if s.material]
-        if any(k in m for m in mats for k in ("玻璃", "镜片", "tripo")):
+        if any(k in m for m in mats for k in ("玻璃", "镜片", "tripo", "文物_", "灯带")):
             continue
         yield o
 

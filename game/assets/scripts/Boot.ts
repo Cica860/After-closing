@@ -180,7 +180,7 @@ export class Boot extends Component {
                 l.luminance = 30 * this.k('sph');
                 l.size = 0.05;
                 l.range = 3.5;
-            } else if (n === '柜内射灯') {
+            } else if (n.startsWith('柜内射灯')) {
                 const l = child.addComponent(SpotLight);
                 l.color = new Color(255, 199, 128, 255);
                 l.luminance = 220 * this.k('spot');
