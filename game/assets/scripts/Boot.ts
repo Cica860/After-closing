@@ -3,10 +3,12 @@
  * - 加载 Blender 导出的 sc1_lobby.glb（预制体）
  * - 按 GLB 里的 cam_main / cam_close 设固定机位
  * - glTF 灯光 Cocos 不导入，这里按同名空节点补灯
- * - URL 参数 ?cam=main|close 切机位；?sph=&spot=&amb=&dir= 调灯光倍率（调参不用重新构建）
+ * - 氛围层见 Atmosphere.ts；镜头轻微呼吸
+ * - URL 参数 ?cam=main|close 切机位；?sph=&spot=&amb=&dir= 调灯光倍率；?bloom=&fog=&mist= 调氛围（0 关闭）；?still=1 关镜头呼吸（截图对比用）
  * @author xiaming
  */
 import { _decorator, Component, Node, Prefab, instantiate, resources, director, Camera, Color, SphereLight, SpotLight, DirectionalLight, Vec3, Quat, sys, MeshRenderer, Material } from 'cc';
+import { Atmosphere } from './Atmosphere';
 const { ccclass } = _decorator;
 
 /** glTF 里相机的竖直视场角（弧度），来自 sc1_lobby.glb 的 cameras */
@@ -19,6 +21,20 @@ const CAM_YFOV: Record<string, number> = {
 export class Boot extends Component {
     private camera: Camera | null = null;
     private lobby: Node | null = null;
+    private camBasePos = new Vec3();
+    private camBaseRot = new Quat();
+    private t = 0;
+
+    /** 镜头呼吸：幅度很小，只为画面不像一张死图 */
+    update(dt: number) {
+        if (!this.lobby || !this.camera || this.param('still')) return;
+        this.t += dt;
+        const q = new Quat();
+        Quat.fromEuler(q, Math.sin(this.t * 0.23) * 0.25, Math.sin(this.t * 0.31) * 0.35, 0);
+        Quat.multiply(q, this.camBaseRot, q);
+        this.camera.node.setWorldRotation(q);
+        this.camera.node.setWorldPosition(this.camBasePos.x, this.camBasePos.y + Math.sin(this.t * 0.5) * 0.006, this.camBasePos.z);
+    }
 
     start() {
         this.setupCamera();
@@ -33,6 +49,7 @@ export class Boot extends Component {
             this.setupLights(this.lobby);
             this.fixGlass(this.lobby);
             this.useCam(this.camName());
+            this.node.addComponent(Atmosphere).init(this.lobby, this.camera!, (key) => this.k(key));
             console.log('[Boot] ready');
             (window as any).__acReady = true;
         });
@@ -55,10 +72,9 @@ export class Boot extends Component {
         return isNaN(v) ? 1 : v;
     }
 
+    /** 相机节点写在 main.scene 里（挂着 BuiltinPipelineSettings：泛光、色调映射、FXAA） */
     private setupCamera() {
-        const node = new Node('MainCamera');
-        director.getScene()!.addChild(node);
-        const cam = node.addComponent(Camera);
+        const cam = director.getScene()!.getChildByName('MainCamera')!.getComponent(Camera)!;
         cam.clearFlags = Camera.ClearFlag.SOLID_COLOR;
         cam.clearColor = new Color(6, 8, 10, 255);
         cam.near = 0.1;
@@ -89,6 +105,8 @@ export class Boot extends Component {
         ref.getWorldRotation(rot);
         this.camera.node.setWorldPosition(pos);
         this.camera.node.setWorldRotation(rot);
+        this.camBasePos.set(pos);
+        this.camBaseRot.set(rot);
         this.camera.fov = (CAM_YFOV[name] ?? 1.0) * 180 / Math.PI;
     }
 
@@ -128,6 +146,12 @@ export class Boot extends Component {
                 l.size = 0.05;
                 l.range = 3;
                 l.spotAngle = 45;
+            } else if (n === '桌面反光') {
+                // 展柜方向打到长桌上的一点暖光
+                const l = child.addComponent(SphereLight);
+                l.color = new Color(255, 205, 140, 255);
+                l.luminance = 15 * this.k('spot');
+                l.range = 2.5;
             } else if (n === '柜内补光') {
                 const l = child.addComponent(SphereLight);
                 l.color = new Color(255, 220, 180, 255);

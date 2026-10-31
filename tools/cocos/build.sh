@@ -1,22 +1,37 @@
 #!/bin/bash
-# 本地改 game/assets → 同步到开发机 → Cocos 命令行构建 web-mobile → 产物和新生成的 meta 拉回本地
-# 用法: SSHPASS=<密码> tools/cocos/build.sh [输出目录，默认 game/build/web-mobile]
-# 密码不写进仓库；HOST / REMOTE 可用环境变量覆盖
+# 本机 Cocos 命令行构建 web-mobile
+# 用法: tools/cocos/build.sh [输出目录，默认 game/build/web-mobile]
+#   CLEAN=1  先清 library/temp 缓存再构建
+#   CC=...   覆盖编辑器路径
+# 前提：Cocos Dashboard 已登录（登录过期时命令行构建会丢掉全部资源导入器，把 meta 写成 "*"）
 # @author xiaming
 set -e
-HOST=${HOST:-liuxiafei@192.168.150.47}
-REMOTE=${REMOTE:-'~/Desktop/ai_vibe/After-closing/game'}
 ROOT=$(cd "$(dirname "$0")/../.." && pwd)
-OUT=${1:-$ROOT/game/build/web-mobile}
+PROJ="$ROOT/game"
+OUT=${1:-$PROJ/build/web-mobile}
 START_SCENE=3a7b41b2-0208-4254-8e22-9f7d2ff4042b   # assets/scenes/main.scene
-CC=/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/MacOS/CocosCreator
-S="sshpass -e"
+CC=${CC:-/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/MacOS/CocosCreator}
+LOG=${TMPDIR:-/tmp}/ac_build.log
 
-$S rsync -a --delete -e ssh "$ROOT/game/assets/" "$HOST:$REMOTE/assets/"
+[ "$CLEAN" = 1 ] && rm -rf "$PROJ/library" "$PROJ/temp"
+set +e
+"$CC" --project "$PROJ" --build "platform=web-mobile;debug=true;startScene=$START_SCENE" > "$LOG" 2>&1
+c=$?
+set -e
+grep -E '^Error' "$LOG" | head -20
 # Cocos 构建成功的退出码是 36
-$S ssh "$HOST" "cd $REMOTE && $CC --project \"\$PWD\" --build 'platform=web-mobile;debug=true;startScene=$START_SCENE' > /tmp/ac_build.log 2>&1; c=\$?; grep -E '^Error' /tmp/ac_build.log | head -20; [ \$c = 36 ] && echo 构建成功 || { echo 构建失败 exit=\$c; tail -30 /tmp/ac_build.log; exit 1; }"
-# 拉回编辑器新生成的 meta（只补不删）
-$S rsync -a --include='*/' --include='*.meta' --exclude='*' -e ssh "$HOST:$REMOTE/assets/" "$ROOT/game/assets/"
-mkdir -p "$OUT"
-$S rsync -a --delete -e ssh "$HOST:$REMOTE/build/web-mobile/" "$OUT/"
-echo "产物: $OUT"
+if [ $c != 36 ]; then
+    echo "构建失败 exit=$c，日志 $LOG"
+    tail -30 "$LOG"
+    exit 1
+fi
+# 导入器丢失时构建也会"成功"，这里兜底检查
+if grep -q '"importer": "\*"' "$PROJ/assets/scenes/main.scene.meta"; then
+    echo "构建失败：场景 meta 被写成 \"*\"，Cocos 大概率没登录。确认 Dashboard 登录后：git checkout game/assets 的 meta，再 CLEAN=1 重试"
+    exit 1
+fi
+if [ "$OUT" != "$PROJ/build/web-mobile" ]; then
+    mkdir -p "$OUT"
+    rsync -a --delete "$PROJ/build/web-mobile/" "$OUT/"
+fi
+echo "构建成功，产物: $OUT"

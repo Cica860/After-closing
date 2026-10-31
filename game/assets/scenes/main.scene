@@ -18,6 +18,9 @@
     "_children": [
       {
         "__id__": 2
+      },
+      {
+        "__id__": 4
       }
     ],
     "_active": true,
@@ -109,5 +112,130 @@
     "_enabled": true,
     "__prefab": null,
     "_id": "bootComp00000000000001"
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "MainCamera",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "_parent": {
+      "__id__": 1
+    },
+    "_children": [],
+    "_active": true,
+    "_components": [
+      {
+        "__id__": 5
+      },
+      {
+        "__id__": 6
+      }
+    ],
+    "_prefab": null,
+    "_lpos": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_lrot": {
+      "__type__": "cc.Quat",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "_lscale": {
+      "__type__": "cc.Vec3",
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "_mobility": 0,
+    "_layer": 1073741824,
+    "_euler": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_id": "camNode00000000000001"
+  },
+  {
+    "__type__": "cc.Camera",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 4
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "_id": "camComp00000000000001"
+  },
+  {
+    "__type__": "de1c2EHcMhAIYRZY5nyTQHG",
+    "_name": "",
+    "_objFlags": 0,
+    "__editorExtras__": {},
+    "node": {
+      "__id__": 4
+    },
+    "_enabled": true,
+    "__prefab": null,
+    "_settings": {
+      "msaa": {
+        "enabled": false,
+        "sampleCount": 4
+      },
+      "enableShadingScale": false,
+      "shadingScale": 0.5,
+      "bloom": {
+        "enabled": true,
+        "type": 0,
+        "material": {
+          "__uuid__": "ffb54b0a-924d-4e26-9475-565d07d28443",
+          "__expectedType__": "cc.Material"
+        },
+        "kawaseFilterMaterial": {
+          "__uuid__": "ffb54b0a-924d-4e26-9475-565d07d28443",
+          "__expectedType__": "cc.Material"
+        },
+        "mipmapFilterMaterial": {
+          "__uuid__": "9c3ea99f-fd05-43ec-9067-14ce54ccf9be",
+          "__expectedType__": "cc.Material"
+        },
+        "enableAlphaMask": false,
+        "iterations": 3,
+        "threshold": 0.6,
+        "intensity": 1.2
+      },
+      "toneMapping": {
+        "material": {
+          "__uuid__": "732e6703-6e2d-43d6-a5e2-6d9c0c6fe2ee",
+          "__expectedType__": "cc.Material"
+        }
+      },
+      "colorGrading": {
+        "enabled": false,
+        "material": null,
+        "contribute": 1,
+        "colorGradingMap": null
+      },
+      "fsr": {
+        "enabled": false,
+        "material": null,
+        "sharpness": 0.8
+      },
+      "fxaa": {
+        "enabled": true,
+        "material": {
+          "__uuid__": "025b97cc-7a78-444c-96f9-d1627ac0b44c",
+          "__expectedType__": "cc.Material"
+        }
+      }
+    },
+    "_editorPreview": false,
+    "_id": "bpsComp00000000000001"
   }
 ]
