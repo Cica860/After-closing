@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { Prologue } from '../../game/assets/scripts/Prologue';
-import { dressHall } from './HallAtmosphere';
+import { dressHall, museumSurface } from './HallAtmosphere';
 const canvas = document.querySelector<HTMLCanvasElement>('#scene')!;
 const status = document.querySelector('#load-status')!;
 try {
@@ -25,7 +25,10 @@ try {
                     const color = m.color.clone();
                     if (m.name.indexOf('顶') >= 0) color.multiplyScalar(.48);
                     if (m.name.indexOf('说明牌') >= 0) color.multiply(new THREE.Color(0xb6a88a));
-                    return new THREE.MeshBasicMaterial({ map: m.map, color, side: m.side });
+                    const surface = new THREE.MeshBasicMaterial({ map: m.map, color, side: m.side });
+                    if (m.name.indexOf('墙') >= 0) { surface.color.multiply(new THREE.Color(0xb4b09d)); return museumSurface(surface, .12); }
+                    if (m.name.indexOf('地面') >= 0) { surface.color.multiply(new THREE.Color(0xa8aaa0)); return museumSurface(surface, .10); }
+                    return surface;
                 }
                 if (m.name.startsWith('tripo_mat')) { m.color.set(0x71816b); m.metalness = .42; m.roughness = .78; }
                 if (m.name === '灯带') { m.color.set(0xb9a884); m.emissive.set(0xd5bb81); m.emissiveIntensity = .45; }
