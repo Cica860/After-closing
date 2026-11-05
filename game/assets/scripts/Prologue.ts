@@ -1,5 +1,6 @@
 /** H5 首轮可玩切片：P1–P4；预写对话，不调用 AI。@author xiaming */
 import { Camera, game, ImageAsset, resources, sys, Vec3 } from 'cc';
+import { makeCoinArtwork } from './CoinArt';
 
 type Stage = 'start' | 'dialogue' | 'name' | 'door' | 'clean' | 'flip' | 'zoom' | 'answer' | 'done';
 type Line = { who: string; text: string; face?: number };
@@ -19,6 +20,7 @@ export class Prologue {
     private hint = '';
     private coin: HTMLCanvasElement | null = null;
     private rust = document.createElement('canvas');
+    private coinArt: ReturnType<typeof makeCoinArtwork> | null = null;
     private pointers = new Map<number, { x: number; y: number }>();
     private clean = 0;
     private quarter = 0;
@@ -43,7 +45,7 @@ export class Prologue {
         this.root = document.createElement('section');
         this.root.id = 'ac-prologue';
         this.root.setAttribute('aria-label', '闭馆之后序章试玩');
-        this.root.innerHTML = `<style>${STYLE}</style><div class="ac-shade"></div><header><span>闭馆之后 <small>序章 · 鉴定日</small></span><span id="ac-step">P1—P4 试玩</span></header><div id="ac-goal" role="status"></div><div id="ac-content"></div><div id="ac-hint" role="status"></div><footer>H5 首轮试玩 · 钱币纹样为占位 · 对话使用预写台词</footer>`;
+        this.root.innerHTML = `<style>${STYLE}</style><div class="ac-shade"></div><header><span>闭馆之后 <small>序章 · 鉴定日</small></span><span id="ac-step">P1—P4 试玩</span></header><div id="ac-goal" role="status"></div><div id="ac-content"></div><div id="ac-hint" role="status"></div><footer>序章试玩 · 钱文为字体重排，非实物拓片</footer>`;
         document.body.appendChild(this.root);
         document.addEventListener('visibilitychange', this.visibility);
         window.addEventListener('blur', this.visibility);
@@ -136,17 +138,9 @@ export class Prologue {
     private beginCoin() {
         this.cameraView('cam_coin');
         this.clean = 0; this.quarter = 0; this.yaw = 0; this.sawBack = false; this.scale = 1; this.pan = { x: 0, y: 0 };
+        if (!this.coinArt) this.coinArt = makeCoinArtwork();
         this.rust.width = this.rust.height = 400;
-        const g = this.rust.getContext('2d')!;
-        g.fillStyle = '#42534a'; g.beginPath(); g.arc(200, 200, 174, 0, Math.PI * 2); g.fill();
-        let seed = 17;
-        for (let i = 0; i < 2600; i++) {
-            seed = (seed * 1664525 + 1013904223) >>> 0; const x = seed % 400;
-            seed = (seed * 1664525 + 1013904223) >>> 0; const y = seed % 400;
-            g.fillStyle = ['#7e8257', '#2a443c', '#67735a', '#886b43'][i % 4]; g.fillRect(x, y, 2 + i % 5, 2 + i % 6);
-        }
-        g.globalCompositeOperation = 'destination-in'; g.beginPath(); g.arc(200, 200, 174, 0, Math.PI * 2); g.fill();
-        g.globalCompositeOperation = 'destination-out'; g.fillRect(174, 174, 52, 52); g.globalCompositeOperation = 'source-over';
+        this.rust.getContext('2d')!.drawImage(this.coinArt.rust, 0, 0);
         this.coinUI('clean');
     }
 
@@ -216,17 +210,16 @@ export class Prologue {
     private drawCoin() {
         if (!this.coin) return;
         const g = this.coin.getContext('2d')!; g.clearRect(0, 0, 640, 640);
-        g.save(); g.translate(320 + this.pan.x, 320 + this.pan.y); g.scale(this.scale * Math.max(.045, Math.abs(Math.cos(this.yaw))), this.scale);
-        const grad = g.createRadialGradient(-60, -90, 10, 0, 0, 175); grad.addColorStop(0, '#bba36b'); grad.addColorStop(.7, '#7e7547'); grad.addColorStop(1, '#303e32');
-        g.shadowColor = '#9aab6a'; g.shadowBlur = 20; g.fillStyle = grad; g.beginPath(); g.arc(0, 0, 174, 0, Math.PI * 2); g.fill(); g.shadowBlur = 0;
-        g.strokeStyle = '#b7a66c'; g.lineWidth = 5; g.beginPath(); g.arc(0, 0, 162, 0, Math.PI * 2); g.stroke();
-        if (Math.cos(this.yaw) >= 0) {
-            // 抽象磨损刻痕占位，不冒充尚待实物核对的八思巴文字形。
-            g.strokeStyle = '#414c36'; g.lineWidth = 8;
-            for (let i = 0; i < 4; i++) { g.save(); g.rotate(i * Math.PI / 2); g.beginPath(); g.moveTo(-18, -138); g.lineTo(-18, -77); g.lineTo(16, -77); g.moveTo(7, -135); g.lineTo(7, -94); g.lineTo(29, -94); g.stroke(); g.restore(); }
-        }
+        const squeeze = Math.max(.035, Math.abs(Math.cos(this.yaw))), depth = Math.abs(Math.sin(this.yaw)) * 18;
+        g.save(); g.translate(320 + this.pan.x, 320 + this.pan.y); g.scale(this.scale, this.scale);
+        // 翻转时可见窄厚度，正反面仍使用同一组手势和中央方孔判定。
+        g.save(); g.translate(Math.sign(Math.sin(this.yaw)) * depth / 2, 1.5); g.scale(squeeze, 1);
+        g.shadowColor = '#00000088'; g.shadowBlur = 18; g.fillStyle = '#393d2c'; g.beginPath(); g.ellipse(0, 0, 174, 174, 0, 0, Math.PI * 2); g.fill(); g.shadowBlur = 0; g.restore();
+        if (depth > .5) { g.fillStyle = '#585338'; g.fillRect(-depth / 2, -166, depth, 332); }
+        g.save(); g.translate(-Math.sign(Math.sin(this.yaw)) * depth / 2, 0); g.scale(squeeze, 1);
+        if (this.coinArt) g.drawImage(Math.cos(this.yaw) >= 0 ? this.coinArt.front : this.coinArt.back, -200, -200);
         if (this.stage === 'clean') g.drawImage(this.rust, -200, -200);
-        g.clearRect(-26, -26, 52, 52); g.strokeStyle = '#d2bf79'; g.lineWidth = 4; g.strokeRect(-28, -28, 56, 56); g.restore();
+        g.clearRect(-26, -26, 52, 52); g.restore(); g.restore();
         if (this.stage === 'zoom') { g.strokeStyle = '#d1c29466'; g.setLineDash([5, 8]); g.beginPath(); g.arc(320, 320, 96, 0, Math.PI * 2); g.stroke(); g.setLineDash([]); }
         const status = this.el('ac-coin-status');
         status.textContent = this.stage === 'clean' ? `擦净 ${Math.floor(this.clean * 100)}% / 85%` : this.stage === 'flip' ? (this.sawBack ? '背面是光的。再翻回正面。' : '看看背面。') : `${this.scale.toFixed(1)} 倍 · 把方孔对准光圈`;

@@ -22,6 +22,16 @@ w.HTMLCanvasElement.prototype.getBoundingClientRect = () => ({ left: 0, top: 0, 
 let clock = 0, nextId = 0;
 const frames = new Map();
 const context = { exports: {}, require: () => ({ game: { canvas: w.document.querySelector('#scene') }, sys: { localStorage: w.localStorage }, ImageAsset: class {}, resources: { load: (_, __, cb) => cb(null, { nativeUrl: 'portrait.png' }) }, Vec3: class { constructor(x = 0, y = 0, z = 0) { this.x = x; this.y = y; this.z = z; } } }), window: w, document: w.document, navigator: w.navigator, innerWidth: 640, innerHeight: 800, requestAnimationFrame: fn => { frames.set(++nextId, fn); return nextId; }, cancelAnimationFrame: id => frames.delete(id), console, AudioContext: undefined };
+const cc = context.require(), moduleCache = new Map();
+context.require = name => {
+    if (name === 'cc') return cc;
+    if (!moduleCache.has(name)) {
+        const source = fs.readFileSync(path.resolve(__dirname, '../../game/assets/scripts', name + '.ts'), 'utf8');
+        const compiled = ts.transpileModule(source, { compilerOptions: { target: ts.ScriptTarget.ES2020, module: ts.ModuleKind.CommonJS } }).outputText;
+        const child = { ...context, exports: {} }; vm.runInNewContext(compiled, child); moduleCache.set(name, child.exports);
+    }
+    return moduleCache.get(name);
+};
 vm.runInNewContext(js, context);
 const cameras = [];
 const play = new context.exports.Prologue({ worldToScreen(_, out) { out.x = 100; out.y = 350; } }, name => cameras.push(name));
@@ -74,4 +84,9 @@ for (const choice of [0, 2, 'typed']) {
     dialogue(); assert.ok($('ac-replay'));
 }
 play.destroy(); assert.equal(w.document.querySelector('#ac-prologue'), null); assert.equal(frames.size, 0);
+if (process.env.COIN_ART_OUTPUT) {
+    const art = context.require('./CoinArt').makeCoinArtwork();
+    fs.mkdirSync(process.env.COIN_ART_OUTPUT, { recursive: true });
+    for (const name of ['front', 'back', 'rust']) fs.writeFileSync(path.join(process.env.COIN_ART_OUTPUT, name + '.png'), backing(art[name]).toBuffer('image/png'));
+}
 console.log('PASS: name validation, door hint/camera, real pixel cleaning threshold, background exclusion, front/back, zoom+centering, pointer cancel, all replies, P4 save/resume, cleanup.');
