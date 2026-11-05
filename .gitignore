@@ -11,3 +11,6 @@ blender/textures/
 # Pixabay 视频原件：blender/scripts/fetch_pixabay.py 重新下载
 art_ref/素材/视频/
 blender/models/
+
+# 独立 H5 交互预览依赖
+tools/h5-preview/node_modules/

@@ -1,0 +1,8 @@
+{
+  "name": "after-closing-h5-preview",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs", "test": "node test.cjs" },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": { "esbuild": "0.28.2", "jsdom": "30.1.3", "@napi-rs/canvas": "1.1.0", "typescript": "5.9.3" }
+}

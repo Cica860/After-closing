@@ -9,6 +9,7 @@
  */
 import { _decorator, Component, Node, Prefab, instantiate, resources, director, Camera, Color, SphereLight, SpotLight, DirectionalLight, Vec3, Quat, sys, MeshRenderer, Material, profiler } from 'cc';
 import { Atmosphere } from './Atmosphere';
+import { Prologue } from './Prologue';
 const { ccclass } = _decorator;
 
 /** glTF 里相机的竖直视场角（弧度），来自 sc1_lobby.glb 的 cameras */
@@ -26,6 +27,9 @@ const CAM_PRESET: Record<string, { pos: Vec3; look: Vec3; fov: number }> = {
 
 @ccclass('Boot')
 export class Boot extends Component {
+    private prologue: Prologue | null = null;
+
+    onDestroy() { this.prologue?.destroy(); }
     private camera: Camera | null = null;
     private lobby: Node | null = null;
     private camBasePos = new Vec3();
@@ -62,6 +66,10 @@ export class Boot extends Component {
             this.node.addComponent(Atmosphere).init(this.lobby, this.camera!, (key) => this.k(key));
             console.log('[Boot] ready');
             (window as any).__acReady = true;
+            // 带 cam 参数保留原来的纯场景截图模式；默认进入 H5 序章试玩。
+            if (sys.isBrowser && !this.param('cam') && this.param('play') !== '0') {
+                this.prologue = new Prologue(this.camera!, name => this.useCam(name));
+            }
         });
     }
 
