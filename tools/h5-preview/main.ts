@@ -9,7 +9,7 @@ try {
     renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.15;
+    renderer.toneMappingExposure = .95;
     const scene = new THREE.Scene(); scene.background = new THREE.Color(0x080e0c);
     const camera = new THREE.PerspectiveCamera(74, 1, .1, 100);
     const resize = () => { renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); };
@@ -17,7 +17,7 @@ try {
     new GLTFLoader().load('./assets/sc1_lobby.glb', gltf => {
         scene.add(gltf.scene);
         gltf.scene.traverse((n: any) => {
-            if (n.isLight) n.intensity *= .018;
+            if (n.isLight) n.intensity *= .008;
             if (!n.isMesh) return;
             const fix = (m: any) => {
                 if (m.name.startsWith('baked_')) return new THREE.MeshBasicMaterial({ map: m.map, color: m.color, side: m.side });
@@ -26,10 +26,10 @@ try {
             };
             n.material = Array.isArray(n.material) ? n.material.map(fix) : fix(n.material);
         });
-        scene.add(new THREE.HemisphereLight(0x798a9a, 0x161c13, .55));
-        const lamp = new THREE.PointLight(0xffd19b, 18, 5); lamp.position.set(1.5, 2, -.3); scene.add(lamp);
+        scene.add(new THREE.HemisphereLight(0x798a9a, 0x161c13, .32));
+        const lamp = new THREE.PointLight(0xffd19b, 7, 5); lamp.position.set(1.5, 2, -.3); scene.add(lamp);
         const useCam = (name: string) => {
-            const custom: Record<string, number[]> = { cam_door: [-3, 1.6, -2.4, -3.2, 1.45, -5.9, 55], cam_coin: [-1.05, 1.25, 2.62, -1.05, .79, 2.22, 40] };
+            const custom: Record<string, number[]> = { cam_main: [-.6, 1.65, 4.8, 0, .05, -1.8, 64], cam_door: [-3, 1.6, -2.4, -3.2, 1.45, -5.9, 55], cam_coin: [-1.05, 1.25, 2.62, -1.05, .79, 2.22, 40] };
             const p = custom[name];
             if (p) { camera.position.set(p[0], p[1], p[2]); camera.lookAt(p[3], p[4], p[5]); camera.fov = p[6]; }
             else { const source = gltf.scene.getObjectByName(name) as THREE.PerspectiveCamera; if (source) { source.getWorldPosition(camera.position); source.getWorldQuaternion(camera.quaternion); camera.fov = source.fov || 74; } }

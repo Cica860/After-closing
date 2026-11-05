@@ -18,8 +18,9 @@ const CAM_YFOV: Record<string, number> = {
     cam_close: 0.9500216,
 };
 
-/** GLB 里没有的机位：位置、注视点、竖直视场角（度）。坐标见 sc1_lobby.glb 节点包围盒 */
+/** 运行时机位：主视角构图覆盖与额外特写；位置、注视点、竖直视场角（度）。 */
 const CAM_PRESET: Record<string, { pos: Vec3; look: Vec3; fov: number }> = {
+    cam_main: { pos: new Vec3(-0.6, 1.65, 4.8), look: new Vec3(0, 0.05, -1.8), fov: 64 }, // 收少量天花板，门和展柜成为画面主体
     cam_coin: { pos: new Vec3(-1.05, 1.25, 2.62), look: new Vec3(-1.05, 0.79, 2.22), fov: 40 },  // P3 擦钱币：长桌桌面
     cam_plate: { pos: new Vec3(1.55, 1.28, 0.6), look: new Vec3(1.55, 1.05, -0.05), fov: 42 },   // P5/P9 说明牌
     cam_door: { pos: new Vec3(-3.0, 1.6, -2.4), look: new Vec3(-3.2, 1.45, -5.9), fov: 55 },      // P2 玻璃门

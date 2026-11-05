@@ -31,6 +31,7 @@ export class Prologue {
     private audio: AudioContext | null = null;
     private faces: string[] = [];
     private face = 4;
+    private view: 'hall' | 'coin' = 'hall';
     private destroyed = false;
     private raf = 0;
     private lastFrame = 0;
@@ -70,6 +71,8 @@ export class Prologue {
     private button(id: string, fn: () => void) { this.el(id).onclick = fn; }
     private set(stage: Stage, step: string, goal = '') {
         this.stage = stage; this.idle = 0; this.hold = 0;
+        this.root.dataset.stage = stage;
+        this.root.classList.remove('ac-speaking');
         this.pointers.clear(); this.pinch = 0;
         this.el('ac-step').textContent = step;
         this.el('ac-goal').textContent = goal;
@@ -78,8 +81,14 @@ export class Prologue {
         this.coin = null;
     }
 
+    private cameraView(name: string) {
+        this.view = name === 'cam_coin' ? 'coin' : 'hall';
+        this.root.dataset.view = this.view;
+        this.useCam(name);
+    }
+
     private startScreen() {
-        this.useCam('cam_main');
+        this.cameraView('cam_main');
         this.set('start', '序章 · 鉴定日');
         let saved = false;
         try { const s = JSON.parse(sys.localStorage.getItem(SAVE_KEY) || 'null'); saved = s?.version === 1 && s?.coin_awake === true && typeof s.player_name === 'string'; } catch (_) { /* 损坏或禁用存储时仍可从头开始 */ }
@@ -113,19 +122,19 @@ export class Prologue {
     }
 
     private door() {
-        this.useCam('cam_main');
+        this.cameraView('cam_main');
         this.set('door', 'P2 · 出不去', '去门口看看');
         this.hint = '玻璃门在展厅左前方。点击门把手旁的光圈。';
         this.el('ac-content').innerHTML = '<button id="ac-door" aria-label="推开玻璃门"><span>◇</span>玻璃门</button>';
         this.button('ac-door', () => {
             if (this.stage !== 'door') return;
-            this.useCam('cam_door'); this.tone(80, .15);
+            this.cameraView('cam_door'); this.tone(80, .15);
             this.say([{ who: '玻璃门', text: '咔哒。门锁死了，推不动。' }, { who: '手机', text: '18:00 · 无服务' }, { who: '摊主 · 内心', text: '保安呢……不对，保安下班也得巡逻吧。' }, { who: '摊主 · 内心', text: '……兜里怎么这么烫？' }, { who: '铜钱', text: '钱面上的锈，在应急灯下泛着一层诡异的绿光。' }], () => this.beginCoin(), 'P2 · 门锁死了');
         });
     }
 
     private beginCoin() {
-        this.useCam('cam_coin');
+        this.cameraView('cam_coin');
         this.clean = 0; this.quarter = 0; this.yaw = 0; this.sawBack = false; this.scale = 1; this.pan = { x: 0, y: 0 };
         this.rust.width = this.rust.height = 400;
         const g = this.rust.getContext('2d')!;
@@ -246,7 +255,7 @@ export class Prologue {
     }
 
     private finish(write: boolean) {
-        this.face = 4; this.useCam('cam_main'); this.saveWarning = '';
+        this.face = 4; this.cameraView('cam_main'); this.saveWarning = '';
         if (write) try { sys.localStorage.setItem(SAVE_KEY, JSON.stringify({ version: 1, player_name: this.player, coin_clean: Math.round(this.clean * 100), coin_awake: true, checkpoint: 'P4' })); } catch (_) { this.saveWarning = '浏览器未允许保存；本次流程已完成，刷新后需重玩。'; }
         this.set('done', 'P4 · 已完成', '第一段可玩流程已打通');
         this.el('ac-content').innerHTML = `<article class="ac-card ac-complete">${this.portrait()}<p class="ac-kicker">通宝已醒来</p><h1>闭馆之后，<br>故事才刚开始。</h1><p id="ac-summary"></p><p id="ac-save"></p><p class="ac-muted">本次试玩到此结束。接下来是 P5：湮来了。</p><button id="ac-replay">重新试玩 P1–P4</button></article>`;
@@ -261,6 +270,7 @@ export class Prologue {
     }
     private showLine() {
         const line = this.lines[0]; this.shown = 0; this.textTime = 0;
+        this.root.classList.toggle('ac-speaking', line.who === '通宝');
         if (line.face !== undefined) this.face = line.face;
         this.el('ac-content').innerHTML = `<div class="ac-dialog-wrap">${line.who === '通宝' ? this.portrait() : ''}<button id="ac-dialog" aria-label="继续对话"><span id="ac-who"></span><span id="ac-text" aria-live="polite"></span><small>点击显示全句 / 继续 ▷</small></button></div>`;
         this.el('ac-who').textContent = line.who;
@@ -341,4 +351,35 @@ const STYLE = `
 @keyframes ac-pulse{50%{box-shadow:0 0 35px #d9c47d99}}@keyframes ac-shiver{25%{translate:3px 0}75%{translate:-3px 0}}#ac-prologue .ac-shiver{animation:ac-shiver .18s 2}
 @media(max-height:650px){#ac-prologue header{top:10px}#ac-prologue #ac-goal{top:65px;font-size:13px}#ac-prologue .ac-card{max-height:calc(100dvh - 115px);padding:18px}#ac-prologue h1{font-size:26px}#ac-prologue .ac-inspect{inset:100px 0 90px}#ac-prologue .ac-answer .ac-spirit{height:55px}#ac-prologue .ac-dialog-wrap>.ac-spirit{height:100px}#ac-prologue #ac-dialog{min-height:125px}}
 @media(prefers-reduced-motion:reduce){#ac-prologue .ac-emphasis,#ac-prologue .ac-shiver{animation:none}}
+
+/* 构图调整：把舞台交给场景与文物；只改变布局，不改变手势坐标和判定。 */
+#ac-prologue header{left:6%;right:6%;top:max(28px,env(safe-area-inset-top));color:#d2c5a5}
+#ac-prologue .ac-shade{background:linear-gradient(180deg,#050b0bc9 0%,#050b0b08 24%,#050b0b12 46%,#050b0bd9 80%,#050b0bf5 100%)}
+#ac-prologue .ac-intro{top:auto;bottom:max(100px,13dvh);left:8%;transform:none;width:min(430px,84vw);max-height:calc(100dvh - 170px);padding:0;background:none;border:0;box-shadow:none;overflow:auto}
+#ac-prologue .ac-intro h1{font-size:clamp(32px,5.5vw,47px);line-height:1.5;letter-spacing:5px;margin:16px 0 20px;text-shadow:0 3px 24px #000}
+#ac-prologue .ac-intro p:not(.ac-kicker){font-size:14px;line-height:1.9;color:#c5c6b6;margin-bottom:24px}
+#ac-prologue .ac-intro>button{width:min(290px,100%);text-align:left;padding:12px 20px;border-color:#b9a77799;background:#354238d9}
+#ac-prologue .ac-intro>.ac-secondary{font-size:12px;background:#101c1780;border-color:#8b977b44;color:#b5beac}
+#ac-prologue .ac-intro small{margin-top:18px;letter-spacing:2px}
+#ac-prologue .ac-register{left:8%;top:auto;bottom:100px;transform:none;width:min(370px,84vw);background:#101c18ed;border-color:#8d98725c}
+#ac-prologue #ac-goal{top:115px;font-size:15px;font-weight:400;letter-spacing:3px;color:#d9d3bd}
+#ac-prologue .ac-dialog-wrap{left:7%;right:7%;bottom:max(76px,calc(env(safe-area-inset-bottom) + 54px));max-width:760px}
+#ac-prologue #ac-dialog{min-height:142px;padding:20px 26px;background:linear-gradient(110deg,#101e19f5,#101d19e8);border:1px solid #a4976c44;border-left:2px solid #b9a36b;box-shadow:0 12px 40px #0003}
+#ac-prologue #ac-text{font-size:16px;line-height:1.9;letter-spacing:.5px}
+#ac-prologue #ac-dialog small{color:#819184;letter-spacing:1px}
+#ac-prologue[data-view=coin] .ac-shade{background:radial-gradient(ellipse at 50% 45%,#1d3028ce 0%,#0a1713ed 52%,#050e0afa 100%);backdrop-filter:blur(16px) saturate(.45);-webkit-backdrop-filter:blur(16px) saturate(.45)}
+#ac-prologue[data-view=coin] #ac-goal{top:125px;font-family:"Songti SC",serif;font-size:17px;letter-spacing:3px}
+#ac-prologue .ac-inspect{inset:155px 0 125px;display:block}
+#ac-prologue .ac-inspect:before{content:"";position:absolute;left:50%;top:43%;translate:-50% -50%;width:min(66vw,370px,43dvh);aspect-ratio:1;border:1px solid #b7a6771a;border-radius:50%;box-shadow:0 0 100px #8c9f5b0a;pointer-events:none}
+#ac-prologue #ac-coin{position:absolute;left:50%;top:43%;transform:translate(-50%,-50%);width:min(116vw,660px,68dvh);height:auto;flex:none;max-width:none;filter:drop-shadow(0 18px 38px #0009)}
+#ac-prologue #ac-coin-status{position:absolute;bottom:72px;left:0;width:100%;text-align:center;font-size:12px;letter-spacing:2px;color:#a9b69c;margin:0}
+#ac-prologue .ac-tools{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);gap:14px;margin:0;white-space:nowrap}
+#ac-prologue .ac-tools button{background:#1b2b224d;border-color:#8c9d6d44;border-radius:24px;padding:5px 15px}
+#ac-prologue #ac-help{position:absolute;bottom:-16px;left:50%;transform:translateX(-50%);border:0;background:none;color:#a9b49d;font-size:11px;letter-spacing:2px;text-decoration:underline;text-underline-offset:5px}
+#ac-prologue #ac-hint{bottom:max(65px,calc(env(safe-area-inset-bottom) + 45px));max-width:580px;margin:auto;font-size:12px;line-height:1.7;color:#b3c1a5}
+#ac-prologue footer{font-size:9px;letter-spacing:1px;color:#718273}
+#ac-prologue.ac-speaking .ac-dialog-wrap>.ac-spirit{position:absolute;left:50%;bottom:calc(100% + 30px);transform:translateX(-50%);margin:0;width:230px;height:230px;filter:drop-shadow(0 0 46px #adc77733)}
+#ac-prologue .ac-answer{background:#101e19f2;border-color:#a4976c44;box-shadow:0 20px 70px #0005}
+@media(min-width:1000px){#ac-prologue .ac-intro{left:10%;bottom:15dvh}#ac-prologue .ac-register{left:10%;bottom:14dvh}#ac-prologue header{left:5%;right:5%}#ac-prologue .ac-inspect{inset:130px 0 115px}}
+@media(max-height:650px){#ac-prologue header{top:14px}#ac-prologue #ac-goal,#ac-prologue[data-view=coin] #ac-goal{top:78px;font-size:14px}#ac-prologue .ac-intro{bottom:65px;max-height:calc(100dvh - 135px)}#ac-prologue .ac-intro h1{font-size:28px;margin:8px 0}#ac-prologue .ac-intro p:not(.ac-kicker){margin-bottom:12px}#ac-prologue .ac-register{bottom:65px}#ac-prologue .ac-inspect{inset:105px 0 70px}#ac-prologue #ac-coin{top:35%;width:min(110vw,44dvh)}#ac-prologue .ac-inspect:before{top:35%;width:27dvh}#ac-prologue .ac-dialog-wrap{bottom:58px}#ac-prologue #ac-dialog{min-height:118px;padding:12px 20px}#ac-prologue.ac-speaking .ac-dialog-wrap>.ac-spirit{width:140px;height:140px;bottom:calc(100% + 12px)}#ac-prologue #ac-hint{bottom:44px}}
 `;
